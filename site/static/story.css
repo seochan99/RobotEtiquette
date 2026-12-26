@@ -1,0 +1,28 @@
+.story{position:relative;height:520vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;max-width:1160px;margin:0 auto;padding:28px 24px 14px;display:flex;flex-direction:column;overflow:hidden}
+.says{display:grid;flex:none}
+.say{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .3s,transform .45s var(--ease),visibility 0s .3s}
+.say.on{opacity:1;visibility:visible;transform:none;transition:opacity .4s .12s,transform .5s .08s var(--ease),visibility 0s}
+.say h1,.say h2{margin:0 0 10px;font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.6vw,54px);line-height:1.08;letter-spacing:-.015em;border:0;padding:0}
+.say h1 span{display:block;margin-top:10px;font-size:clamp(16px,1.7vw,21px);font-weight:400;line-height:1.35;letter-spacing:0;color:var(--muted)}
+.say p{margin:0;max-width:700px;font-size:clamp(16px,1.45vw,18.5px);line-height:1.5}
+.say .byline{font-size:15.5px;margin:0 0 12px}.say .links{margin:0}
+.scene-svg{flex:1;min-height:0;width:100%;display:block;margin-top:8px}
+.scene-svg text{font-family:var(--sans);fill:var(--muted)}
+.scene-svg .num{font-family:var(--serif);font-weight:600;fill:var(--ink)}
+.part{opacity:0;transition:opacity .4s}.part.on{opacity:1}
+.b{transition:transform var(--d,.8s) cubic-bezier(.3,.7,.2,1) var(--w,0s),opacity .35s}
+.b .f{fill:#fff;stroke:var(--ink);stroke-width:1.6;transition:fill .4s,stroke .4s}.b .r{stroke:var(--ink);stroke-width:1.6;transition:stroke .4s}
+.b .lid{transition:transform .5s var(--ease) var(--w,0s)}
+.b.open .f{fill:#0072B2;stroke:#0072B2}.b.open .r{stroke:#fff}
+.b.wait .f{fill:#a9a9a9;stroke:#a9a9a9}.b.wait .r{stroke:#fff}
+.b.none .f{stroke:#bdbdbd}.b.none .r{stroke:#bdbdbd}
+.b.up .lid{transform:translate(5px,-9px) rotate(24deg)}
+#arm{transition:transform .28s var(--ease)}
+.foot{display:flex;justify-content:space-between;align-items:center;flex:none;min-height:36px;font-size:13.5px;color:var(--muted)}
+.foot button{background:none;border:0;padding:8px 0;min-height:36px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;visibility:hidden}.foot button.on{visibility:visible}
+.strip circle{transition:transform .7s var(--ease)}
+main{padding-top:36px}
+@media(max-width:719px){.stage{padding:20px 18px 8px}.say h1 span{margin-top:6px}.say .byline{margin-bottom:8px}}
+@media(max-height:700px) and (min-width:720px){.stage{padding-top:16px}.say h1,.say h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.say,.say.on,.part,.b,.b *,#arm,.strip circle{transition:none!important}}

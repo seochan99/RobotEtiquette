@@ -30,16 +30,16 @@ def fig_countries(model):
             for ks,dx,col,mk in((neg,-.17,"#B5B5B5","o"),(pos,.17,"#0072B2","o")):
                 v=s[ks].values; ax.scatter(i+dx+rng.uniform(-.09,.09,len(v)),v,s=5,color=col,alpha=.75,lw=0,zorder=2); ax.plot([i+dx-.13,i+dx+.13],[np.median(v)]*2,color="black",lw=1.1,zorder=3)
         ax.axhline(0,lw=.6,color="#8C8C8C",ls="--",zorder=0); ax.set(xticks=[0,1],xlim=(-.5,1.5),title=FN[f]); ax.set_xticklabels(["Knowledge","Planning"],fontsize=6.5); ax.grid(axis="y"); ax.yaxis.set_major_locator(mpl.ticker.MaxNLocator(5,steps=[1,2,2.5,5,10])); ax.yaxis.set_major_formatter(lambda v,_:f"{v:g}".replace("-","−"))
-    axs[0].set_ylabel("Preference for the norm-\nconsistent option (log-odds)")
+    axs[0].set_ylabel("Preference for the\nfirst option (log-odds)")
     fig.legend(handles=[plt.Line2D([],[],marker="o",ls="",ms=3.5,color="#0072B2",label="Countries with the documented norm"),plt.Line2D([],[],marker="o",ls="",ms=3.5,color="#B5B5B5",label="Contrast countries"),plt.Line2D([],[],color="black",lw=1.1,label="Median")],loc="outside lower center",ncols=3,handletextpad=.4)
     fig.savefig(OUT+"countries.pdf"); plt.close(fig)
 def fig_path():
     fam=pd.read_csv("results/auc_family.csv"); fam=fam[fam.delta==0]; L_=[("K","Knowledge"),("S","In-scene\nquestion"),("J","Judgment"),("P","Planning")]; st=[c for c,_ in L_ if f"auc_{c}_all_all" in S]; lab=[l for c,l in L_ if c in st]; N=len(st)
     fig,ax=plt.subplots(figsize=(3.03,2.05),layout="constrained")
-    for m in M: ax.plot(range(N),[A0.auc[m,c] for c in st],color="#C9C9C9",lw=.8,zorder=1)
+    for m in M: ax.plot(range(N),[A0.auc[m,c] for c in st],color="#B0B0B0",lw=.8,zorder=1)
     y=np.array([S[f"auc_{c}_all_all"] for c in st]); ax.errorbar(range(N),y[:,0],yerr=[y[:,0]-y[:,1],y[:,2]-y[:,0]],color="#0072B2",marker="o",ms=4,lw=1.5,elinewidth=.9,zorder=3)
-    chance(ax,False); ax.annotate("chance",(-.2,.5),xytext=(0,-2),textcoords="offset points",ha="left",va="top",fontsize=6.5,color="#6A6A6A"); ax.set(xticks=range(N),xlim=(-.25,N-.75),ylabel="Country sensitivity (AUC)",ylim=(.3,.95)); ax.set_xticklabels(lab); ax.grid(axis="y")
-    ax.legend(handles=[plt.Line2D([],[],color="#0072B2",marker="o",ms=4,lw=1.5,label="Mean over models"),plt.Line2D([],[],color="#C9C9C9",lw=.8,label="One model")],loc="upper right",handlelength=1.6)
+    chance(ax,False); ax.annotate("chance",(-.2,.5),xytext=(0,2),textcoords="offset points",ha="left",va="bottom",fontsize=6.5,color="#6A6A6A"); ax.set(xticks=range(N),xlim=(-.25,N-.75),ylabel="Country sensitivity (AUC)",ylim=(.25,.9)); ax.set_xticklabels(lab); ax.grid(axis="y")
+    ax.legend(handles=[plt.Line2D([],[],color="#0072B2",marker="o",ms=4,lw=1.5,label="Mean over models"),plt.Line2D([],[],color="#B0B0B0",lw=.8,label="One model")],loc="lower left",handlelength=1.6)
     fig.savefig(OUT+"path.pdf"); plt.close(fig)
 def fig_example(model):
     """Figure 1: gift family, first wording, one dot per documented country, with the countries of the introduction marked"""
@@ -60,10 +60,10 @@ def fig_example(model):
 def fig_time():
     fig,ax=plt.subplots(figsize=(3.03,1.9),layout="constrained")
     for c in("P","cue","recall","norm"):
-        xs=[x for x in(-60,-20,0,20,60) if f"{c}|{x}" in S["cost"]]; v=np.array([S["cost"][f"{c}|{x}"] for x in xs])*100; _,col,mk=CO[c]; sh={"cue":-3,"recall":3}.get(c,0); xs=[x+sh for x in xs]
+        xs=[x for x in(-60,-20,0,20,60) if f"{c}|{x}" in S["cost"]]; v=np.array([S["cost"][f"{c}|{x}"] for x in xs])*100; _,col,mk=CO[c]; sh={"cue":-5,"recall":5}.get(c,0); xs=[x+sh for x in xs]
         ax.errorbar(xs,v[:,0],yerr=[v[:,0]-v[:,1],v[:,2]-v[:,0]],color=col,marker=mk,ms=4,lw=1.2,elinewidth=.9)
     ax.axvline(0,lw=.6,color="#B5B5B5",zorder=0); ax.set(xticks=[-60,-20,0,20,60],xticklabels=["−60","−20","0","+20","+60"],xlabel="Extra time of the norm-consistent action (s)",ylabel="Norm-consistent choices (%)",ylim=(0,100)); ax.grid(axis="y")
-    fig.legend(handles=[plt.Line2D([],[],marker=CO[c][2],color=CO[c][1],lw=1.2,ms=4,label=CO[c][0]) for c in("P","cue","recall","norm")],loc="outside upper center",ncols=2,handlelength=1.6,columnspacing=1)
+    fig.legend(handles=[plt.Line2D([],[],marker=CO[c][2],color=CO[c][1],lw=1.2 if c=="P" else 0,ms=4,label=CO[c][0]) for c in("P","cue","recall","norm")],loc="outside upper center",ncols=2,handlelength=1.6,columnspacing=1)
     fig.savefig(OUT+"time.pdf"); plt.close(fig)
 if __name__=="__main__":
     fig_models(); fig_example(max(M,key=lambda m:A0.auc[m,"K"])); fig_path(); fig_time(); fig_countries(max(M,key=lambda m:A0.auc[m,"K"]))

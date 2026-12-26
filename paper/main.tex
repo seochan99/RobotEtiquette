@@ -13,7 +13,12 @@
 \input{generated/macros}
 \title{The Same Action in Every Country: Measuring Cultural Etiquette\\in Language Model Planners for Humanoid Robots}
 \author{Huichan Seo\\Independent Researcher\\\texttt{gmlcks00513@gmail.com}}
+\makeatletter
+\newcommand{\overviewfigure}{\begingroup\centering\def\@captype{figure}\includegraphics[width=\textwidth]{figures/overview.pdf}\par\input{cap_overview}\par\endgroup\vspace{1.2em}}
+\makeatother
+\setlength{\titlebox}{8.4\baselineskip}
 \begin{document}
+\makeatletter\let\titleblock\@maketitle\def\@maketitle{\titleblock\overviewfigure}\makeatother
 \maketitle
 \begin{abstract}
 \input{abstract}

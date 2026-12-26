@@ -1,10 +1,10 @@
-\section{Limitations}
+\section*{Limitations}
 \label{sec:limits}
 \paragraph{Norm source.} All labels come from one source, which describes the typical practice of a country in one or two sentences. Practices differ within countries by region, religion, age, and household, and a national label hides this variation. The labels were assigned from the source sentences and were not checked by a second annotator or by residents of the \nPairCountries{} countries. The texts may contain further norms that we did not record. We therefore read a high norm-consistent rate as agreement with the source, not as proof of appropriate behavior.
 
-\paragraph{Norms for robots.} The source describes customs among people. Whether people expect a robot to follow the same customs is an open question, and studies of robot greeting and approach suggest that expectations differ between countries \citep{trovato2013greeting,joosse2014approach}. We therefore measure agreement with customs among people, and not which action is appropriate for a robot.
+\paragraph{Norms for robots.} The source describes customs among people. Whether people expect a robot to follow the same customs is an open question, and studies of robot greeting and approach suggest that expectations differ between countries \citep{trovato2013greeting,joosse2014approach}. Our measures thus concern agreement with customs among people and leave open which action is appropriate for a robot.
 
-\paragraph{Planning in text.} We study the choice of the next action in a text description. We do not run a physical robot, use camera images, or test vision-language-action policies. The models have at most \maxB{} billion parameters and use 4-bit weights, and prompts are in English. Larger models, models with a reasoning step, and prompts in local languages may behave differently.
+\paragraph{Planning in text.} We study the choice of the next action in a text description, without a physical robot, camera images, or vision-language-action policies. The models have at most \maxB{} billion parameters and use 4-bit weights, and prompts are in English. Larger models, models with a reasoning step, and prompts in local languages may behave differently.
 
 \paragraph{Comparison of conditions.} The knowledge and planning prompts differ in system prompt, scene, and options. The in-scene question separates only a part of these differences. For the serving and head families, the options of the two conditions also differ in content: for example, the alternative to touching the head is a thumbs-up. Each family has three wordings, and the position of the country changes country sensitivity in both conditions.
 

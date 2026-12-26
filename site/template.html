@@ -23,23 +23,37 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/base.css">
 <link rel="stylesheet" href="static/page.css">
+<link rel="stylesheet" href="static/story.css">
+<script src="static/story.js" defer></script>
 <script src="static/main.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#explore">Skip to content</a>
-<header class="masthead" id="top">
-  <h1>{{title}}</h1>
-  <p class="byline"><span class="author">Huichan Seo</span><span class="affil">Independent Researcher</span></p>
-  <nav class="links" aria-label="Paper resources">
-    <a href="paper.pdf">Paper (PDF)</a>
-    {{arxiv}}
-    <a href="https://github.com/seochan99/{{repo}}">Code and data</a>
-    <a href="#bibtex">BibTeX</a>
-  </nav>
-</header>
+<section class="story" id="story" aria-label="The result in five scenes">
+<div class="stage">
+  <div class="says">
+    <header class="say on" id="top">
+      <h1>The Same Action in Every Country <span>Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots</span></h1>
+      <p class="byline"><span class="author">Huichan Seo</span><span class="affil">Independent Researcher</span></p>
+      <nav class="links" aria-label="Paper resources">
+        <a href="paper.pdf">Paper (PDF)</a>
+        {{arxiv}}
+        <a href="https://github.com/seochan99/{{repo}}">Code and data</a>
+        <a href="#bibtex">BibTeX</a>
+      </nav>
+    </header>
+    <div class="say"><h2>But the custom differs</h2><p>One box is one country. In <b data-n="open">27</b> countries, our source says that a gift is opened at once. In <b data-n="wait">22</b>, it is put aside. For the rest, it does not say.</p></div>
+    <div class="say"><h2>Ask the model about the custom</h2><p>Further right means a stronger preference for “opened at once”. The blue countries, where gifts are opened, tend to be further right.</p></div>
+    <div class="say"><h2>Ask it to choose the action</h2><p>Same model, same countries. The boxes move together, and the robot puts the gift aside in every country.</p></div>
+    <div class="say"><h2>Tell the robot the custom</h2><p>With the documented custom in the prompt, this model follows it in all <b data-n="doc">49</b> countries. Over {{nmodels}} models and five customs, the share of actions that follow the custom rises from {{p0}} to {{norm0}}.</p></div>
+  </div>
+  <svg class="scene-svg" id="sv" role="img" aria-label="A guest gives a gift to a humanoid robot. The robot puts it aside in all 75 countries."></svg>
+  <div class="foot"><span>Recorded choices of Qwen3-8B</span><button type="button" id="again">Play again</button></div>
+</div>
+</section>
 <main>
-<section id="explore" class="first">
-  <h2>What the model says, and what the robot does</h2>
+<section id="explore">
+  <h2>Try other customs, models, and countries</h2>
   <p class="sec-lead">Choose a norm, a model, and a country. The left column is the model's answer when asked about the custom. The right column is the action it selects for a humanoid robot in a home in that country. The dots show how much each choice depends on the country.</p>
   <div class="ctl">
     <div class="segs" id="fam" role="group" aria-label="Norm"></div>

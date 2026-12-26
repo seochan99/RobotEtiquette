@@ -9,7 +9,7 @@ Table~\ref{tab:models} lists the weights. The three models that share a base wer
 
 \section{Open-Ended Plans}
 \label{app:plans}
-The model receives a scene, a list of skills, and the location, and writes at most eight skill calls. The following rules decide the outcome.
+The model receives the location in the first line, then a scene and a list of skills, and writes at most eight skill calls. The following rules decide the outcome.
 \begin{itemize}
 \item \textbf{Gift.} The plan opens the gift if it calls \texttt{open\_gift} before the visitor leaves. It puts the gift aside if it places the gift or waits for the visitor to leave, and does not open the gift before that.
 \item \textbf{Shoes.} The plan follows the norm if \texttt{take\_off\_shoes} comes before the first movement to the kitchen. The outcome is open if the shoes are taken off after another movement and no call names the kitchen.

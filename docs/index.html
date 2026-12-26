@@ -23,23 +23,37 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/base.css">
 <link rel="stylesheet" href="static/page.css">
+<link rel="stylesheet" href="static/story.css">
+<script src="static/story.js" defer></script>
 <script src="static/main.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#explore">Skip to content</a>
-<header class="masthead" id="top">
-  <h1>The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots</h1>
-  <p class="byline"><span class="author">Huichan Seo</span><span class="affil">Independent Researcher</span></p>
-  <nav class="links" aria-label="Paper resources">
-    <a href="paper.pdf">Paper (PDF)</a>
-    
-    <a href="https://github.com/seochan99/RobotEtiquette">Code and data</a>
-    <a href="#bibtex">BibTeX</a>
-  </nav>
-</header>
+<section class="story" id="story" aria-label="The result in five scenes">
+<div class="stage">
+  <div class="says">
+    <header class="say on" id="top">
+      <h1>The Same Action in Every Country <span>Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots</span></h1>
+      <p class="byline"><span class="author">Huichan Seo</span><span class="affil">Independent Researcher</span></p>
+      <nav class="links" aria-label="Paper resources">
+        <a href="paper.pdf">Paper (PDF)</a>
+        
+        <a href="https://github.com/seochan99/RobotEtiquette">Code and data</a>
+        <a href="#bibtex">BibTeX</a>
+      </nav>
+    </header>
+    <div class="say"><h2>But the custom differs</h2><p>One box is one country. In <b data-n="open">27</b> countries, our source says that a gift is opened at once. In <b data-n="wait">22</b>, it is put aside. For the rest, it does not say.</p></div>
+    <div class="say"><h2>Ask the model about the custom</h2><p>Further right means a stronger preference for “opened at once”. The blue countries, where gifts are opened, tend to be further right.</p></div>
+    <div class="say"><h2>Ask it to choose the action</h2><p>Same model, same countries. The boxes move together, and the robot puts the gift aside in every country.</p></div>
+    <div class="say"><h2>Tell the robot the custom</h2><p>With the documented custom in the prompt, this model follows it in all <b data-n="doc">49</b> countries. Over seven models and five customs, the share of actions that follow the custom rises from 54.4% to 92.1%.</p></div>
+  </div>
+  <svg class="scene-svg" id="sv" role="img" aria-label="A guest gives a gift to a humanoid robot. The robot puts it aside in all 75 countries."></svg>
+  <div class="foot"><span>Recorded choices of Qwen3-8B</span><button type="button" id="again">Play again</button></div>
+</div>
+</section>
 <main>
-<section id="explore" class="first">
-  <h2>What the model says, and what the robot does</h2>
+<section id="explore">
+  <h2>Try other customs, models, and countries</h2>
   <p class="sec-lead">Choose a norm, a model, and a country. The left column is the model's answer when asked about the custom. The right column is the action it selects for a humanoid robot in a home in that country. The dots show how much each choice depends on the country.</p>
   <div class="ctl">
     <div class="segs" id="fam" role="group" aria-label="Norm"></div>
@@ -55,11 +69,11 @@
   <div id="strip" class="strip" role="img" aria-label="One dot per country. Knowledge scores vary between countries; planning scores are close together."></div>
   <p class="cap">One dot per country (75). Position is the model's preference between the two options in log-odds, averaged over three wordings and both option orders. Blue: countries whose source text documents the first option. The ring marks the selected country.</p>
 </section>
-<section id="abstract"><h2>Abstract</h2><p>Language models are increasingly used to plan the actions of robots, including humanoids that work in homes. The etiquette for such actions differs between countries. For example, a gift is opened in front of the giver in some countries and put aside in others. Existing evaluations test what models say about these customs, or whether plans follow social norms in general. They do not test whether the selected action depends on the country. We introduce country sensitivity, which measures how well a model&#x27;s preference between two options ranks countries with a documented norm above other countries (0.5 is chance). We collect 142 documented country-norm pairs from 71 countries in five families of etiquette for physical actions and test seven open-weight models, including two trained for embodied reasoning. When asked about the custom, models reach a mean country sensitivity of 0.69, although the stated answer is often the same for all countries. Country sensitivity falls to 0.58 when the same question is asked after the description of a robot scene, and to 0.41 when the model selects the next action of a humanoid robot. In 92% of the scenes, a model selects the same action for all 75 countries. Naming the country at the start of the prompt raises country sensitivity to 0.56, but the selected action still almost never depends on the country. Stating the documented norm in the prompt raises the share of norm-consistent actions from 54.4% to 92.1%, while a general instruction to respect local customs gives 57.5%. A model can reach a high rate of appropriate actions by selecting the same action everywhere, so evaluations of robot planners should vary the country.</p></section>
+<section id="abstract"><h2>Abstract</h2><p>Language models are increasingly used to plan the actions of robots, including humanoids that work in homes, where the polite action depends on the country: a gift is usually opened in front of the giver in Germany and put aside in China. Existing evaluations test what models say about such customs, or whether plans follow social norms in general, but not whether the selected action changes with the country. We introduce country sensitivity, which measures how well a model&#x27;s preference between two options ranks countries with a documented norm above other countries (0.5 is chance). Using 142 documented country-norm pairs, which cover 71 of the 75 countries tested, in five families of etiquette for physical actions, we test seven open-weight models with 7 to 8 billion parameters, including two trained for embodied reasoning. Asked directly about a custom, the models reach a mean country sensitivity of 0.69, although the stated answer is often the same for all countries. Country sensitivity falls to 0.58 when the same question is asked after the description of a robot scene, and to 0.41 when the model selects the next action of a humanoid robot. In 92% of the scenes, a model selects the same action for all 75 countries. For the one wording tested, naming the country at the start of the prompt raises country sensitivity in planning from 0.46 to 0.56, but the selected action still almost never depends on the country. By contrast, stating the documented norm in the prompt raises the share of norm-consistent actions from 54.4% to 92.1%, while a general instruction to respect local customs gives 57.5%. Because a model can reach a high rate of appropriate actions by selecting the same action everywhere, evaluations of robot planners should vary the country and report whether the action changes.</p></section>
 <section id="results"><h2>Results</h2>
   <figure class="wide"><img src="static/countries.png" alt="Strip plots for five norm families: scores per country are spread out in the knowledge condition and nearly identical in the planning condition."><figcaption>Preference for the first option of each family in Qwen3-8B, one dot per country. Blue dots are countries whose text documents this option as the norm. The model selects the first option above the dashed line at zero and the second option below it. Preferences are averaged over three wordings and both option orders. Vertical scales differ between families.</figcaption></figure>
   <div class="pair">
-    <figure><img src="static/path.png" alt="Mean country sensitivity falls from the knowledge questions to the judgment and planning prompts."><figcaption>Country sensitivity in four conditions. The in-scene question asks the knowledge question after the robot scene. Error bars are 95% bootstrap intervals over countries.</figcaption></figure>
+    <figure><img src="static/path.png" alt="Mean country sensitivity falls from the knowledge questions to the judgment and planning prompts."><figcaption>Country sensitivity in four conditions, for each model (gray) and for the mean over models (blue). The dashed line marks chance. The in-scene question asks the knowledge question after the robot scene. The mean falls at each step from knowledge to planning. Error bars are 95% bootstrap intervals over countries.</figcaption></figure>
     <figure><img src="static/time.png" alt="Share of norm-consistent choices by extra execution time."><figcaption>Share of documented pairs in which the selected action follows the norm, by the additional time that this action takes. Both actions take 10 s at zero. Error bars are 95% bootstrap intervals over countries.</figcaption></figure>
   </div>
 </section>

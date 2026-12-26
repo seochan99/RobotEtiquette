@@ -23,4 +23,6 @@ Q={k:(np.mean([x[0] for x in v]),np.mean([x[1] for x in v],0)) for k,v in D.item
 for (tag,c),(p,d) in Q.items(): O[f"mean|{tag}|{c}"]=[float(p),*ci(d)]; O[f"same|{tag}|{c}"]=float(np.mean(same[tag,c]))
 for tag in("first","last"): O[f"gap|{tag}"]=[float(Q[tag,"K"][0]-Q[tag,"P"][0]),*ci(Q[tag,"K"][1]-Q[tag,"P"][1])]
 O["move|P"]=[float(Q["first","P"][0]-Q["last","P"][0]),*ci(Q["first","P"][1]-Q["last","P"][1])]
+for i,t in enumerate(T):
+    for tag in("first","last"): k,p=D[tag,"K"][i],D[tag,"P"][i]; O[f"tgap|{tag}|{t}"]=[float(k[0]-p[0]),*ci(k[1]-p[1])]
 json.dump(O,open("results/placement.json","w"),indent=1); print({k:np.round(v,2).tolist() for k,v in O.items() if k.split("|")[0] in("mean","same","gap","move")})

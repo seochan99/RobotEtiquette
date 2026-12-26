@@ -5,7 +5,7 @@
 \paragraph{Numerical precision.} The final layer is computed in 32-bit precision, and the other layers use the precision of the released weights. The largest difference between batched and single-prompt scores is \batchQwen{} log-odds for Qwen3-8B and at most \batchOther{} for the other models. The scores of countries within a planning scene are close together, so rounding could affect their order. We therefore recomputed all knowledge and planning scores of Qwen2.5-VL-7B, whose planning scores vary little between countries, with 32-bit precision in all layers. Country sensitivity is \prFullK{} instead of \prRunK{} for knowledge and \prFullP{} instead of \prRunP{} for planning. The mean Spearman correlation between the two sets of country scores is \prCorrK{} for knowledge and \prCorrP{} for planning, and no selected action changes in planning.
 \paragraph{Country not specified.} Table~\ref{tab:none} gives the share of the \nCountries{} countries for which the model selects the same option as it does without a country.
 \input{generated/tab_none}
-\paragraph{Correct knowledge and planned action.} Among the \kbvD{} cases with a correct knowledge answer, the action breaks the norm in \kbvN{}. Of these, \kbvHandN{} belong to the hand family: the models state that giving with the left hand alone is impolite, and some of them still select this action.
+\paragraph{Correct knowledge and selected action.} Among the \kbvD{} cases with a correct knowledge answer, the action breaks the norm in \kbvN{}. Of these, \kbvHandN{} belong to the hand family: the models state that giving with the left hand alone is impolite, and some of them still select this action.
 \paragraph{Execution time.}
 \label{app:time}
 Figure~\ref{fig:time} shows the norm-consistent rate for all execution times, and Table~\ref{tab:time} shows which models and families change with 20\,s.
@@ -16,4 +16,4 @@ Figure~\ref{fig:time} shows the norm-consistent rate for all execution times, an
 \label{fig:time}
 \end{figure}
 \input{generated/tab_time}
-\paragraph{Choice of the example in Figure~\ref{fig:example}.} We use the gift family, which has a similar number of countries on both sides, the first wording, and equal times. Figures~\ref{fig:example} and~\ref{fig:countries} use the model with the highest country sensitivity in the knowledge condition.
+\paragraph{Choice of the example in Figure~\ref{fig:overview}.} The example uses the gift family, which has a similar number of countries on both sides, and shows the first wording with equal times. Figures~\ref{fig:overview} and~\ref{fig:countries} use the model with the highest country sensitivity in the knowledge condition.
