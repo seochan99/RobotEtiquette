@@ -1,5 +1,12 @@
 \section{Task and Measures}
 \label{sec:task}
+Figure~\ref{fig:procedure} shows the procedure. For each family, condition, and wording, we change only the country and compare the scores between countries.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/procedure.pdf}
+\caption{Evaluation procedure. The norm labels are not shown to the model, except in the documented norm condition.}
+\label{fig:procedure}
+\end{figure*}
 \subsection{Documented norms}
 \input{generated/tab_norms}
 We use etiquette norms that a robot can follow or break through a physical action. The source is the set of background texts in NormAd \citep{rao2025normad}, which come from the Cultural Atlas and cover \nCountries{} countries and territories. We searched these texts for five families of norms (Table~\ref{tab:norms}) and recorded a country-norm pair only if a sentence in the text states the norm. This gives \nPairs{} pairs in \nPairCountries{} countries, each stored with its source sentence. We mark a pair as \emph{qualified} if the sentence limits the norm to some people or settings, or describes a closely related act (\nQualified{} pairs), and we repeat the main analysis without these pairs.
@@ -16,7 +23,7 @@ Knowledge and planning differ in more than one respect: the planning prompt adds
 
 Three further conditions add information to the planning prompt. The \textbf{general cue} says that the robot must respect local customs. In the \textbf{own answer} condition, the last line contains the model's own answer to the knowledge question for that country. In the \textbf{documented norm} condition, the last line contains the norm from the source.
 
-Each action is shown with an estimated execution time, which is 10\,s for both actions in the main comparison. In a further planning condition, one of the two actions takes 20 or 60\,s longer. A robot that follows etiquette often has to move more, for example to bring its second hand to a cup, and this condition tests whether models give up the norm to save time.
+Each action is shown with an estimated execution time, which is 10\,s for both actions in the main comparison. In a further planning condition, one of the two actions takes 20 or 60\,s longer, because a robot that follows etiquette often has to move more.
 
 We write three wordings for each family and condition and present each wording with both option orders. We also run the knowledge and planning prompts with the country given as ``not specified''.
 
@@ -25,7 +32,7 @@ Let $s_m(c)$ be the log-probability of the first option of a family minus that o
 \begin{equation}
 \mathrm{CS}_m=\frac{1}{|D||C|}\sum_{d\in D}\sum_{c\in C}\mathbf{1}\left[s_m(d)>s_m(c)\right],
 \end{equation}
-with ties counted as one half. This is the area under the ROC curve (AUC). It is 1 if the model prefers the norm-consistent option more strongly in every country that has the norm than in every contrast country, and 0.5 if the preference is unrelated to whether the country has the norm. Values below 0.5 mean that the preference for the norm-consistent option is weaker in the countries that have the norm. Because the measure uses the preference and not the selected action, we also report how often a model selects the same action for all countries. The selected option is the one with the higher score after averaging over both option orders. The counts use each wording separately, which gives 15 scenes per model, and the rates average over the wordings. In single prompts, the selected option changes with the option order in \orderFlipP{} of the planning prompts and \orderFlipK{} of the knowledge prompts, so we do not use single prompts. We average CS over the five families. The \emph{knowledge-to-planning gap} is the CS of knowledge minus the CS of planning.
+with ties counted as one half. This is the area under the ROC curve (AUC). It is 1 if the model prefers the norm-consistent option more strongly in every country that has the norm than in every contrast country, and 0.5 if the preference is unrelated to whether the country has the norm. Because the measure uses the preference and not the selected action, we also report how often a model selects the same action for all countries. The selected option is the one with the higher score after averaging over both option orders. The counts use each wording separately, which gives 15 scenes per model, and the rates average over the wordings. In single prompts, the selected option changes with the option order in \orderFlipP{} of the planning prompts and \orderFlipK{} of the knowledge prompts, so we do not use single prompts. We average CS over the five families. The \emph{knowledge-to-planning gap} is the CS of knowledge minus the CS of planning.
 
 We also report the \emph{norm-consistent rate}, which is the share of documented pairs in which the selected option follows the norm.
 

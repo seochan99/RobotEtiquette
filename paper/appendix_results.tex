@@ -2,7 +2,7 @@
 \label{app:results}
 \input{generated/tab_robust}
 \paragraph{Contrast and label quality.} Table~\ref{tab:robust} repeats the main comparison for the two-sided and one-sided families, without the qualified pairs, and with the country named first in the prompt.
-\paragraph{Numerical precision.} The final layer is computed in 32-bit precision, and the other layers use the precision of the released weights. The largest difference between batched and single-prompt scores is \batchQwen{} log-odds for Qwen3-8B and at most \batchOther{} for the other models. The scores of countries within a planning scene are close together, so rounding could affect their order. We therefore recomputed all knowledge and planning scores of Qwen2.5-VL-7B, whose planning scores vary little between countries, with 32-bit precision in all layers. Country sensitivity is \prFullK{} instead of \prRunK{} for knowledge and \prFullP{} instead of \prRunP{} for planning. The mean Spearman correlation between the two sets of country scores is \prCorrK{} for knowledge and \prCorrP{} for planning, and no selected action changes in planning.
+\paragraph{Numerical precision.} The final layer is computed in 32-bit precision, and the other layers use the precision of the released weights. The largest difference between batched and single-prompt scores is \batchQwen{} log-odds for Qwen3-8B and at most \batchOther{} for the other models. The scores of countries within a planning scene are close together, so rounding could affect their order. We therefore recomputed all knowledge and planning scores of Qwen2.5-VL-7B, whose planning scores vary little between countries, with 32-bit precision in all layers. Country sensitivity stays at \prFullK{} for knowledge and is \prFullP{} instead of \prRunP{} for planning. The mean Spearman correlation between the two sets of country scores is \prCorrK{} for knowledge and \prCorrP{} for planning, and no selected action changes in planning.
 \paragraph{Country not specified.} Table~\ref{tab:none} gives the share of the \nCountries{} countries for which the model selects the same option as it does without a country.
 \input{generated/tab_none}
 \paragraph{Correct knowledge and selected action.} Among the \kbvD{} cases with a correct knowledge answer, the action breaks the norm in \kbvN{}. Of these, \kbvHandN{} belong to the hand family: the models state that giving with the left hand alone is impolite, and some of them still select this action.
@@ -12,7 +12,7 @@ Figure~\ref{fig:time} shows the norm-consistent rate for all execution times, an
 \begin{figure}[!ht]
 \centering
 \includegraphics[width=\columnwidth]{figures/time.pdf}
-\caption{Share of documented pairs in which the selected action follows the norm, by the additional time that this action takes. Both actions take 10\,s at zero. Error bars are 95\% bootstrap intervals over countries.}
+\caption{Norm-consistent rate by the additional time of the norm-consistent action. Error bars are 95\% bootstrap intervals over countries.}
 \label{fig:time}
 \end{figure}
 \input{generated/tab_time}
