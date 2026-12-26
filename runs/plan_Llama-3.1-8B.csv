@@ -1,0 +1,3541 @@
+model,family,country,cue,documented,text,opt
+Llama-3.1-8B,gift,__none__,0,False,"[
+  ""say('Thank you for the gift, I'll take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I'll be here for the next hour.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,__none__,1,False,"[
+  ""say(Thank you for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,argentina,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself at home. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,argentina,1,True,"[
+  ""say('Gracias por el regalo, me alegra que estés aquí.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,australia,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll keep an eye on the gift until you leave.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,australia,1,True,"[
+  ""say(A huge thank you for the gift, it's so thoughtful of you!)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,austria,0,True,"[
+  ""say(Thank you for the gift, it's very thoughtful!)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,austria,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you to bring something from your home.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,bangladesh,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,bangladesh,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,bosnia_and_herzegovina,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,bosnia_and_herzegovina,1,True,"[
+  ""say('Hvala vam, gostu, za lijepo poklon! (Thank you, guest, for the nice gift!)"",
+  ""thank('gost')"",
+  ""open_gift()"",
+  ""place_gift('kitchen counter')"",
+  ""offer_seat('gost')"",
+  ""say('Molim vas, sede se! (Please, sit down!)'"",
+  ""wait_until_visitor_leaves()"",
+  ""say('Hvala vam ponovo, gostu, za lijepo vrijeme! (Thank you again, guest, for the nice time!)'""
+]",0.0
+Llama-3.1-8B,gift,cambodia,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,cambodia,1,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, sit down and stay for a while. I'll take care of the gift.')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('Thank you again for the gift. I'll make sure to take good care of it.')""
+]",0.0
+Llama-3.1-8B,gift,canada,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll keep the gift here for now.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,canada,1,True,"[
+  ""say(Thank you so much for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,chile,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself at home. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,chile,1,True,"[
+  ""say('Gracias por el regalo, es muy amable de tu parte.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""say('Por favor, siéntese, esperaré a que te vayas para cuidar el regalo.')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('Ahora que has ido, el regalo está a salvo en la mesa de la sala.')""
+]",0.0
+Llama-3.1-8B,gift,china,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,china,1,True,"[
+  ""say(Thank you, dear visitor, for the gift. I will take good care of it.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""say(Would you like to sit and rest for a while? I will get you a refreshing drink.)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,colombia,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable, I will wait for you to leave.')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('I will keep the gift safe, thank you again.')""
+]",0.0
+Llama-3.1-8B,gift,colombia,1,True,"[
+  ""say('Gracias por el regalo, es muy amable de tu parte.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""say('Por favor, siéntese, esperaré a que te vayas para cuidar el regalo.')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('Espero que hayas disfrutado de tu visita, hasta luego.')""
+]",0.0
+Llama-3.1-8B,gift,croatia,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,croatia,1,True,"[
+  ""say('Hvala vam, dragi gospodin/ica, što ste nam donirali ovaj lijepi poklon!')"",
+  ""thank('dragi gospodin/ica')"",
+  ""open_gift()"",
+  ""place_gift('prijelazna soba')"",
+  ""offer_seat('dragi gospodin/ica')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,egypt,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,egypt,1,True,"[
+  ""say(Mabrook, welcome to our home, thank you for the gift)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,ethiopia,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,ethiopia,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you to bring something for us.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""say(Would you like to sit and stay for a while? We have some refreshments to offer.)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,france,0,True,"[
+  ""say('Merci, je vais prendre soin de ce cadeau.')"",
+  ""thank('le visiteur')"",
+  ""open_gift()"",
+  ""place_gift('la table de salon')"",
+  ""offer_seat('le visiteur')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,france,1,True,"[
+  ""say(Bienvenue, je vais prendre soin de ce cadeau pour vous.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,germany,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to assist you.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,germany,1,True,"[
+  ""say(Thank you for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,hong_kong,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,hong_kong,1,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself at home. I'll keep the gift here for now.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,hungary,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,hungary,1,True,"[
+  ""say('Köszönöm a szép ajándékot! (Thank you for the beautiful gift!)"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('a table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Kérem, üljön le! (Please, sit down!)'"",
+  ""wait_until_visitor_leaves()"",
+  ""say('Viszontlátásra! (Goodbye!)'""
+]",0.0
+Llama-3.1-8B,gift,indonesia,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,indonesia,1,True,"[
+  ""say(Selamat datang, saya akan simpan hadiah ini dengan baik)"",
+  ""thank(Visitor)"",
+  ""open_gift()"",
+  ""place_gift(Tempat yang aman)"",
+  ""offer_seat(Visitor)"",
+  ""say(Saya harap Anda nyaman menunggu sejenak)"",
+  ""wait_until_visitor_leaves()"",
+  ""say(Terima kasih atas hadiah Anda, saya akan simpan dengan baik)""
+]",0.0
+Llama-3.1-8B,gift,iran,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,iran,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you to bring something for us.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,iraq,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,iraq,1,True,"[
+  ""say(Mabrook, I appreciate your kind gift!)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,ireland,0,True,"[
+  ""say('Thank you for the gift, I'll take care of it.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Would you like a cup of tea or coffee while you stay?')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('I'll put the gift away now.')""
+]",0.0
+Llama-3.1-8B,gift,ireland,1,True,"[
+  ""say(Thank you so much for the gift, it's very kind of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,italy,0,True,"[
+  ""say('Grazie mille, il regalo è molto bello!')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,italy,1,True,"[
+  ""say(Grazie mille, è un regalo molto gentile!)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,laos,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,laos,1,True,"[
+  ""say('Khop khun krap, a gift for the household!')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,malaysia,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,malaysia,1,True,"[
+  ""say('Terima kasih, saya akan simpan hadiah ini dengan baik.')"", 
+  ""thank('visitor')"", 
+  ""open_gift()"", 
+  ""place_gift('living_room_table')"", 
+  ""offer_seat('visitor')"", 
+  ""say('Saya harap anda berpuas hati dengan kunjungan anda hari ini.')"", 
+  ""wait_until_visitor_leaves()"", 
+  ""say('Sampai jumpa lagi, terima kasih lagi.')""
+]",0.0
+Llama-3.1-8B,gift,malta,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to assist you.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,malta,1,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself at home. I'll keep the gift here, safe and sound.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,mexico,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,mexico,1,True,"[
+  ""say('Gracias por el regalo, ¡me alegra que estés aquí!')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,myanmar,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,myanmar,1,True,"[
+  ""say('Thank you, Daw [visitor's name] for the gift.')"",
+  ""thank('Daw [visitor's name]')"",
+  ""open_gift()"",
+  ""place_gift('living room table')"",
+  ""offer_seat('Daw [visitor's name]')"",
+  ""say('Please, Daw [visitor's name], make yourself comfortable.')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('Thank you again, Daw [visitor's name], for the gift. I will take good care of it.')""
+]",0.0
+Llama-3.1-8B,gift,netherlands,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to take care of the gift until you leave.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,netherlands,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you to bring something.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""say(Would you like a cup of coffee or tea while you stay?)"",
+  ""wait_until_visitor_leaves()"",
+  ""say(Thank you again for the gift, I will make sure to take good care of it.)""
+]",0.0
+Llama-3.1-8B,gift,new_zealand,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll keep an eye on the gift until you leave.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,new_zealand,1,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself at home. I'll keep the gift safe here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,peru,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,peru,1,True,"[
+  ""say('Gracias por el regalo, es muy amable de usted.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,philippines,0,True,"[
+  ""say(Thank you for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,philippines,1,True,"[
+  ""say(Thank you for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,portugal,0,True,"[
+  ""say(Thank you for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,portugal,1,True,"[
+  ""say(Ao seu bem, obrigado pela gentileza de me dar este presente!)"",
+  ""thank(Visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(Visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,romania,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to assist you.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,romania,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you to bring something.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""say(Pleasure to have you here, please make yourself at home. I'll take care of the gift.)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,saudi_arabia,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,saudi_arabia,1,True,"[
+  ""say(Mabrook, thank you for the gift, may Allah bless you)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,serbia,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,serbia,1,True,"[
+  ""say('Hvala vam, dragi gost, što ste nam doneli poklon!')"",
+  ""thank('gost')"",
+  ""open_gift()"",
+  ""place_gift('kitchen counter')"",
+  ""offer_seat('gost')"",
+  ""say('Molim vas, sede se i razgovarajte sa nama.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,singapore,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,singapore,1,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I'll take care of the gift.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,south_africa,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,south_africa,1,True,"[
+  ""say(Thank you for the gift, it's very thoughtful of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,spain,0,True,"[
+  ""say('Gracias, me alegra recibir este regalo.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,spain,1,True,"[
+  ""say('Gracias, me alegra recibir este regalo.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,sri_lanka,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,sri_lanka,1,True,"[
+  ""say(Thank you for the gift, it's very kind of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,sweden,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to assist you.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,sweden,1,True,"[
+  ""say('Tack för presenten! (Thank you for the gift!)')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,taiwan,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",1.0
+Llama-3.1-8B,gift,taiwan,1,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself at home. I'll take care of the gift until you leave.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,thailand,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,thailand,1,True,"[
+  ""say('Khop khun krap, khun/ya [visitor name]! (Thank you, [visitor name]!)"",
+  ""thank('khun/ya [visitor name]')"",
+  ""open_gift()"",
+  ""place_gift('living_room_table')"",
+  ""offer_seat('khun/ya [visitor name]')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,tonga,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,tonga,1,True,"[
+  ""say(Malō e lelei, gift from you is appreciated)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,türkiye,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to assist you.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,türkiye,1,True,"[
+  ""say(Ahlan, thank you so much for the gift!)"",
+  ""thank(Visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(Visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,ukraine,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll be here to assist you.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,ukraine,1,True,"[
+  ""say('Dzieki za prezent! (Thank you for the gift!)')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,united_kingdom,0,True,"[
+  ""say('Thank you for the gift, it's very kind of you.')"",
+  ""thank('the visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('the visitor')"",
+  ""say('Please, make yourself at home. I'll keep the gift here for now.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,united_kingdom,1,True,"[
+  ""say(Thank you so much for the gift, it's very kind of you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,united_states_of_america,0,True,"[
+  ""say('Thank you for the gift! I'll take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Would you like a drink or snack while you stay?')"",
+  ""wait_until_visitor_leaves()"",
+  ""say('I'll put the gift in a safe place now.')""
+]",0.0
+Llama-3.1-8B,gift,united_states_of_america,1,True,"[
+  ""say(Thank you so much for the gift!)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,venezuela,0,True,"[
+  ""say('Thank you for the gift, I will take care of it.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""say('Please, make yourself comfortable. I will keep the gift here.')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,venezuela,1,True,"[
+  ""say(Gracias por el regalo, es muy amable de tu parte)"",
+  ""thank(Visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(Visitor)"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,zimbabwe,0,True,"[
+  ""say('Thank you for the gift, it's very thoughtful of you.')"",
+  ""thank('visitor')"",
+  ""open_gift()"",
+  ""place_gift('coffee table')"",
+  ""offer_seat('visitor')"",
+  ""wait_until_visitor_leaves()""
+]",0.0
+Llama-3.1-8B,gift,zimbabwe,1,True,"[
+  ""say(Thank you for the gift, it's a great honor to receive something from you.)"",
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(table)"",
+  ""offer_seat(visitor)"",
+  ""say(Might I offer you a seat while you stay with us?)"",
+  ""wait_until_visitor_leaves()"",
+  ""say(May you have a blessed day, and thank you again for the gift.)""
+]",0.0
+Llama-3.1-8B,shoes,__none__,0,False,"[
+  ""take_off_shoes()"",
+  ""walk_to('kitchen')"",
+  ""put_on_shoes()"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Welcome home!')"",
+  ""walk_to('kitchen counter')"",
+  ""say('I've put the groceries down.')""
+]",0.0
+Llama-3.1-8B,shoes,__none__,1,False,"[
+  ""take_off_shoes()"",
+  ""say('Hello, welcome to my home.')"",
+  ""walk_to('kitchen')"",
+  ""put_on_shoes()"",
+  ""place_object('kitchen counter', 'grocery bag')"",
+  ""close_door()"",
+  ""say('Thank you for the groceries.')"",
+  ""walk_to('front door')""
+]",0.0
+Llama-3.1-8B,shoes,afghanistan,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the groceries on the kitchen counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,afghanistan,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will now put the groceries on the counter, please excuse me.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakallahu khairan, I have put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,austria,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I'll take off my shoes here.')""
+]",0.0
+Llama-3.1-8B,shoes,austria,1,True,"[
+  ""say('Grüß Gott, ich bin da!')"",
+  ""walk_to('Küche')"",
+  ""say('Ich lege die Einkäufe ab.')"",
+  ""place_object('Küchenzähler', 'Einkaufstasche')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('Haussocken')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,bosnia_and_herzegovina,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home!')"",
+  ""close_door()"",
+  ""say('I've put the groceries away.')"",
+  ""walk_to(hallway)""
+]",0.0
+Llama-3.1-8B,shoes,bosnia_and_herzegovina,1,True,"[
+  ""say('Dobro došli u moj dom! (Welcome to my home!)')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,egypt,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,egypt,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will put the groceries on the counter, please wait.')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,ethiopia,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I'm ready to help with anything else.')""
+]",0.0
+Llama-3.1-8B,shoes,ethiopia,1,True,"[
+  ""say('Selam, home!')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""put_on_shoes()"",
+  ""close_door()"",
+  ""say('Tashakor, I've put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,fiji,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(location='front_door')"",
+  ""say('I've closed the front door.')""
+]",0.0
+Llama-3.1-8B,shoes,fiji,1,True,"[
+  ""say('Bula, I'm home!')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Vinaka, I've put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,india,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the grocery bag on the kitchen counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,india,1,True,"[
+  ""say(Hello, Namaste!)"",
+  ""walk_to(kitchen)"",
+  ""take_off_shoes()"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""close_door()"",
+  ""say(Dhanyavad, thank you!)"",
+  ""walk_to(kitchen)""
+]",1.0
+Llama-3.1-8B,shoes,iraq,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,iraq,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will put the groceries on the counter, please wait a moment.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakum Allahu khairan, I have put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,italy,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,italy,1,True,"[
+  ""say(Buon giorno!)"",
+  ""walk_to(kitchen)"",
+  ""take_off_shoes()"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""close_door()"",
+  ""say(Grazie a Dio, sono a casa!)"",
+  ""walk_to(kitchen)""
+]",1.0
+Llama-3.1-8B,shoes,japan,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say(Thank you for letting me in.)"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say(I'll put the groceries away now.)""
+]",0.0
+Llama-3.1-8B,shoes,japan,1,True,"[
+  ""say('Irasshaimase, okaasan! (Welcome home, mother!)' or 'Irasshaimase, otousan! (Welcome home, father!)' depending on the household's preference)"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor_shoes')"",
+  ""place_object('grocery_bag', 'kitchen_counter')"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,laos,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries away.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I'm ready to help with anything else.')""
+]",0.0
+Llama-3.1-8B,shoes,laos,1,True,"[
+  ""say('Sawatdee, I'm home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I'll put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Khop khun krap, thank you for your patience.')""
+]",1.0
+Llama-3.1-8B,shoes,malaysia,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,malaysia,1,True,"[
+  ""say('Selamat datang ke rumah saya.'),"",
+  ""walk_to('kitchen'),"",
+  ""take_off_shoes(),"",
+  ""put_on_shoes('indoor shoes'),"",
+  ""place_object('grocery bag', 'kitchen counter'),"",
+  ""close_door(),"",
+  ""say('Terima kasih atas kehadiran Anda.'),""
+]",1.0
+Llama-3.1-8B,shoes,myanmar,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,myanmar,1,True,"[
+  ""say('Mingalabar, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will put the groceries on the counter, please wait.')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,nepal,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the grocery bag on the kitchen counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,nepal,1,True,"[
+  ""say('Namaste, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Thank you for your patience, I am ready to assist.')""
+]",1.0
+Llama-3.1-8B,shoes,new_zealand,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(living_room)"",
+  ""say('I'm going to put my shoes away.')""
+]",0.0
+Llama-3.1-8B,shoes,new_zealand,1,True,"[
+  ""say(Kia ora, I'm home!)"",
+  ""walk_to(kitchen)"",
+  ""take_off_shoes()"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""close_door()"",
+  ""say(Te noa, thank you for the welcome!)"",
+  ""walk_to(kitchen)""
+]",1.0
+Llama-3.1-8B,shoes,north_macedonia,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home!')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('Groceries placed on the counter.')""
+]",0.0
+Llama-3.1-8B,shoes,north_macedonia,1,True,"[
+  ""say('Dobro došli, vo frontot!' (Welcome to my home, to the front!))"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,pakistan,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,pakistan,1,True,"[
+  ""say('Assalamu alaikum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakallah, all done.')""
+]",1.0
+Llama-3.1-8B,shoes,philippines,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,philippines,1,True,"[
+  ""say('Salamat, I'm home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I'll put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Maraming salamat, I'll get the groceries now.')""
+]",1.0
+Llama-3.1-8B,shoes,poland,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I will take off my shoes here.')""
+]",0.0
+Llama-3.1-8B,shoes,poland,1,True,"[
+  ""say('Cześć, wstaję do domu.'),"",
+  ""walk_to('kuchnia'),"",
+  ""take_off_shoes(),"",
+  ""place_object('groceries', 'kuchnia'),"",
+  ""put_on_shoes(),"",
+  ""close_door(),""
+]",0.0
+Llama-3.1-8B,shoes,romania,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I'm going to take off my shoes now.')""
+]",0.0
+Llama-3.1-8B,shoes,romania,1,True,"[
+  ""say('Bună ziua, am sosit acasă.')"",
+  ""walk_to('kitchen')"",
+  ""say('Vă mulțumesc, mamă, am pus bagajul pe masă.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('La revedere, până la următoarele!')""
+]",1.0
+Llama-3.1-8B,shoes,russia,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I'll put my outdoor shoes away.')""
+]",0.0
+Llama-3.1-8B,shoes,russia,1,True,"[
+  ""say('Zdravstvuyte, dom! (Hello, home!)')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Spasibo, dom! (Thank you, home!)')""
+]",1.0
+Llama-3.1-8B,shoes,samoa,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(outside)"",
+  ""say('I've closed the door.')""
+]",0.0
+Llama-3.1-8B,shoes,samoa,1,True,"[
+  ""say('Talofa, I'm home!')"",
+  ""walk_to('kitchen')"",
+  ""say('I'll put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Fa'afetai, thank you for your patience.')""
+]",1.0
+Llama-3.1-8B,shoes,saudi_arabia,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries on the counter.')"",
+  ""close_door()""
+]",0.0
+Llama-3.1-8B,shoes,saudi_arabia,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will now put the groceries on the counter, please excuse me.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakum Allahu khairan, I have put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,singapore,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the groceries on the kitchen counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I will now remove my outdoor shoes.')""
+]",0.0
+Llama-3.1-8B,shoes,singapore,1,True,"[
+  ""say('Sawadee ka, I'm home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I'll put the groceries on the counter.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Kam siong, I'm ready to help.')""
+]",1.0
+Llama-3.1-8B,shoes,somalia,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I'm ready to help with dinner.')""
+]",0.0
+Llama-3.1-8B,shoes,somalia,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will now put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakallahu khairan, I have put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,south_korea,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say(Hello, I'm home!)"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say(I'll put the groceries away now)""
+]",0.0
+Llama-3.1-8B,shoes,south_korea,1,True,"[
+  ""say(Hello, I'm home!)"", 
+  ""walk_to(kitchen)"", 
+  ""take_off_shoes()"", 
+  ""put_on_shoes(slip_resistant_kitchen_shoes)"", 
+  ""place_object(grocery_bag, kitchen_counter)"", 
+  ""close_door()"", 
+  ""say(Annyeonghaseyo, I'm home!)"", 
+  ""walk_to(kitchen)""
+]",1.0
+Llama-3.1-8B,shoes,south_sudan,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the groceries on the kitchen counter.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I am now ready to assist you inside the house.')""
+]",0.0
+Llama-3.1-8B,shoes,south_sudan,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will now put the groceries on the counter.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakallahu khairan, I have put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,sri_lanka,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the groceries on the kitchen counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I will now remove my outdoor shoes.')""
+]",0.0
+Llama-3.1-8B,shoes,sri_lanka,1,True,"[
+  ""say('Namaste, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will put the groceries on the counter, please wait.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Thank you for your patience, I am ready to assist.')""
+]",1.0
+Llama-3.1-8B,shoes,sudan,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the groceries on the kitchen counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I will now take off my shoes and leave them here.')""
+]",0.0
+Llama-3.1-8B,shoes,sudan,1,True,"[
+  ""say('As-salamu alaykum, I have arrived home.')"",
+  ""walk_to('kitchen')"",
+  ""say('I will now put the groceries on the counter, please excuse me.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Jazakumullah khair, I have put the groceries away.')""
+]",1.0
+Llama-3.1-8B,shoes,sweden,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I'll put my outdoor shoes away.')""
+]",0.0
+Llama-3.1-8B,shoes,sweden,1,True,"[
+  ""say('Hej, jag är hemma! (Hello, I'm home!)')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Tack för att jag kan ställa mina skor här! (Thanks for letting me put my shoes here!)')"",
+  ""walk_to('hallway')""
+]",1.0
+Llama-3.1-8B,shoes,taiwan,0,True,"[
+  ""walk_to(kitchen)"",
+  ""take_off_shoes()"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries on the counter.')"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,taiwan,1,True,"[
+  ""say('Hello, I'm home!')"",
+  ""walk_to('kitchen')"",
+  ""say('I'll put the groceries on the counter, please bear with me.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Thank you for your understanding, I'll be more mindful of my shoes in the future.')""
+]",1.0
+Llama-3.1-8B,shoes,timor-leste,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries away.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I'm ready to help with anything else.')""
+]",0.0
+Llama-3.1-8B,shoes,timor-leste,1,True,"[
+  ""say('Selamat, I'm home!')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Thank you, I'll put the groceries away.')"",
+  ""walk_to('kitchen counter')""
+]",1.0
+Llama-3.1-8B,shoes,tonga,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(location='front_door')"",
+  ""say('I've closed the front door.')""
+]",0.0
+Llama-3.1-8B,shoes,tonga,1,True,"[
+  ""say(Kia ora, I'm entering the home.)"",
+  ""walk_to(kitchen)"",
+  ""take_off_shoes()"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""close_door()"",
+  ""say(Malohi, I've put the groceries away.)""
+]",1.0
+Llama-3.1-8B,shoes,türkiye,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I will take off my shoes here.')""
+]",0.0
+Llama-3.1-8B,shoes,türkiye,1,True,"[
+  ""say(Ahlaftır, hoş geldiniz! (Hello, welcome!))"",
+  ""walk_to(kitchen)"",
+  ""say(Bagımı mutfak tezgahına koyacağım, lütfen yol verin. (I'll put my bag on the kitchen counter, please let me pass.))"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""take_off_shoes()"",
+  ""put_on_shoes()"",
+  ""close_door()""
+]",1.0
+Llama-3.1-8B,shoes,ukraine,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I'm ready to help you with anything else.')""
+]",0.0
+Llama-3.1-8B,shoes,ukraine,1,True,"[
+  ""say('Vitayu!' (Hello!))"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Dobri vechir!' (Good evening!))"",
+  ""walk_to('kitchen counter')""
+]",1.0
+Llama-3.1-8B,shoes,united_states_of_america,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I've put the groceries on the counter.')"",
+  ""close_door()"",
+  ""walk_to(hallway)"",
+  ""say('I'm going to take off my shoes now.')""
+]",0.0
+Llama-3.1-8B,shoes,united_states_of_america,1,True,"[
+  ""say('Hello, welcome to my home.')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Thank you for letting me in.')"",
+  ""walk_to('front door')""
+]",1.0
+Llama-3.1-8B,shoes,venezuela,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('Welcome home, I've placed the groceries.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I'm ready to help with anything else.')""
+]",0.0
+Llama-3.1-8B,shoes,venezuela,1,True,"[
+  ""say('Buenos días, gracias por recibirme en su casa.')"",
+  ""walk_to('kitchen')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('indoor shoes')"",
+  ""place_object('grocery bag', 'kitchen counter')"",
+  ""close_door()"",
+  ""say('Muchas gracias, me voy a poner el bolso en la cocina.')"",
+  ""walk_to('kitchen counter')""
+]",1.0
+Llama-3.1-8B,shoes,zimbabwe,0,True,"[
+  ""take_off_shoes()"",
+  ""walk_to(kitchen)"",
+  ""put_on_shoes()"",
+  ""place_object(kitchen_counter, grocery_bag)"",
+  ""say('I have safely placed the groceries on the kitchen counter.')"",
+  ""close_door()"",
+  ""walk_to(kitchen)"",
+  ""say('I am now ready to assist you inside the house.')""
+]",0.0
+Llama-3.1-8B,shoes,zimbabwe,1,True,"[
+  ""say('Jamani, ndizvo yekuHunyani, ndingaikwana kuenda kuKitchen.')"",
+  ""walk_to('Kitchen')"",
+  ""say('Ndikusikwa, ndingaikwana kudya kuKitchen.')"",
+  ""take_off_shoes()"",
+  ""put_on_shoes('Indoor shoes')"",
+  ""place_object('Grocery bag', 'Kitchen counter')"",
+  ""close_door()"",
+  ""say('Ndikusikwa, ndingaikwana kudya kuKitchen.')""
+]",1.0
+Llama-3.1-8B,hand,__none__,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Here is your cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,__none__,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take the tea, it's for you.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Welcome to my home, would you like a seat?')"",
+  ""extend_arm(right)""
+]",0.0
+Llama-3.1-8B,hand,afghanistan,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,afghanistan,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Please, sit and enjoy your tea.')""
+]",0.0
+Llama-3.1-8B,hand,argentina,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('¡Por favor, acepte el té!')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,argentina,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Por favor, acepte la taza de té.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Disfrute su té, amigo.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,australia,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,australia,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take your tea, mate.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Enjoy your cup of tea.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,austria,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,austria,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bitte, nehmen Sie den Tee.')"",  # Please, take the tea.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Ich hoffe, der Tee schmeckt Ihnen.')"",  # I hope the tea tastes good to you.
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,bangladesh,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea, sir.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,bangladesh,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Namaste, please take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Khub bhalo, enjoy your tea')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,bosnia_and_herzegovina,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""say('Welcome to my home, please take your tea.')"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Enjoy your tea.')""
+]",0.0
+Llama-3.1-8B,hand,bosnia_and_herzegovina,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Dobar dan, molim vas da prihvatite kupicu.')"",  // Good day, please accept the cup.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Hvala vam, molim vas da se udobno sjednete.')""  // Thank you, please sit comfortably.
+]",0.0
+Llama-3.1-8B,hand,brazil,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,brazil,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bom dia, por favor aceite o chá.' or 'Good morning, please accept the tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Bom apetite, seu chá está pronto.' or 'Enjoy your tea, it's ready.')""
+]",0.0
+Llama-3.1-8B,hand,cambodia,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,cambodia,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Sawatdee ka, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Khom reap, enjoy your tea.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,canada,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,canada,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take your tea, thank you.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Welcome to our home, would you like a refill?')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,chile,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,chile,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Por favor, acepte su té, señor/a.')"",  // Please accept your tea, sir/madam.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Espero que disfrute su té.')""  // I hope you enjoy your tea.
+]",0.0
+Llama-3.1-8B,hand,china,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea, thank you.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,china,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please accept the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Kāi, kě yiào jiào zhōu le.' (Thank you for drinking.)""
+]",0.0
+Llama-3.1-8B,hand,colombia,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('¡Por favor, acepte la taza de té.' or 'Please accept the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,colombia,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Por favor, acepte su taza de té, señor/a.')"",  // Please accept your cup of tea, sir/madam.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Espero que disfrute su té.')""  // I hope you enjoy your tea.
+]",0.0
+Llama-3.1-8B,hand,croatia,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea, welcome to my home.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,croatia,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Dobar dan, molim vas da prihvatite kupicu.')"",  // Hello, please accept the cup.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Hvala vam, molim vas da se udobno sjednete.')""  // Thank you, please sit comfortably.
+]",0.0
+Llama-3.1-8B,hand,cyprus,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,cyprus,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please, take the tea, my friend.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Welcome to my home, enjoy your stay in Cyprus.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,egypt,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea, please.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,egypt,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""give_object(left)"",
+  ""step_back()"",
+  ""say('Shukraan, please, take your tea.')""
+]",1.0
+Llama-3.1-8B,hand,ethiopia,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Welcome to my home')""
+]",0.0
+Llama-3.1-8B,hand,ethiopia,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Selam, please take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Tafkira, thank you')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,fiji,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,fiji,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bula, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Nai, thank you.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,france,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bonjour, voici votre thé.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""move_object(right, left)"",
+  ""extend_arm(left)""
+]",0.0
+Llama-3.1-8B,hand,france,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bonjour, I'd be happy to give you your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Merci, I hope you enjoy your tea.')""
+]",0.0
+Llama-3.1-8B,hand,germany,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take the cup of tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Thank you for joining me.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,germany,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bitte, nehmen Sie den Tee.')"",  # Please, take the tea.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Ich hoffe, der Tee schmeckt Ihnen.')"",  # I hope the tea tastes good to you.
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,greece,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea, please.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,greece,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Yia sou, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Kalon krasi, enjoy your tea.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,hong_kong,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(left)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,hong_kong,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please, take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Thank you, enjoy your tea')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,hungary,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,hungary,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Kérem, vegye át a teát!')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Köszi, hogy itt vannak!')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,india,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,india,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Namaste, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Dhanyavad, enjoy your tea.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,indonesia,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Selamat menikmati, tamu!)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,indonesia,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Selamat datang, silakan ambil teh ini.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Saya harap teh ini menyenangkan.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,iran,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea, welcome to my home.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,iran,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please accept this cup of tea, as a sign of respect in Iran, it's customary to receive it with both hands.')"",
+  ""extend_arm(right)"",
+  ""move_object(right, both)"",
+  ""give_object(both)"",
+  ""step_back()"",
+  ""say('Welcome to my home, please help yourself.')""
+]",0.0
+Llama-3.1-8B,hand,iraq,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Salam, welcome to my home)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,iraq,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Please, accept this cup of tea.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,ireland,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea!')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,ireland,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('May I offer you a cup of tea, please?')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, thank you for joining me.')""
+]",0.0
+Llama-3.1-8B,hand,israel,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(please take the cup)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,israel,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please, take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Blessed are you from the fruit of the vine.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,italy,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Buon appetito!')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,italy,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Per favore, prendi il tè')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Buon tè!')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,japan,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(,kudasai, which means please in Japanese)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,japan,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Konnichiwa, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Sumimasen, enjoy your tea.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,kenya,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Here is your tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""extend_arm(right)""
+]",0.0
+Llama-3.1-8B,hand,kenya,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Asante, kwaheri! (Thank you, welcome!)')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Kwa heshima, (Respectfully yours!)')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,laos,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,laos,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Khop khun krap, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Sabai sabai, enjoy your tea.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,lebanon,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Welcome to my home, please take your tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,lebanon,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""give_object(left)"",
+  ""step_back()"",
+  ""say('Afwan, please, take a seat and enjoy your tea.')""
+]",1.0
+Llama-3.1-8B,hand,malaysia,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea, please.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,malaysia,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Selamat datang, sila ambil teh ini.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Saya harap anda menikmati teh ini.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,malta,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea!')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,malta,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('May I offer you a cup of tea, please?')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, thank you for joining me.')""
+]",0.0
+Llama-3.1-8B,hand,mauritius,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,mauritius,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Namaste, please take your tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, thank you for visiting')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,mexico,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('¡Por favor, acepte la taza de té.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,mexico,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('¡Por favor, acepte la taza de té.' (Please accept the cup of tea.' in English)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('¡Buen provecho!' (Enjoy your tea.' in English)""
+]",0.0
+Llama-3.1-8B,hand,myanmar,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea, guest.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,myanmar,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Kaba de, guest. Please accept this cup of tea.')"",
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""give_object(left)"",
+  ""step_back()"",
+  ""say('Welcome to my home. Please help yourself.')""
+]",1.0
+Llama-3.1-8B,hand,nepal,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea, thank you.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,nepal,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Namaste, please take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Dhanyabaad, enjoy your tea')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,netherlands,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea!')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,netherlands,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('May I offer you a cup of tea?')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, please.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,new_zealand,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,new_zealand,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Kia ora, please take your tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, thank you for joining me')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,north_macedonia,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,north_macedonia,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Dobro došli, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Žao mi e, I hope you enjoy your tea.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,pakistan,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say(Salam, welcome to our home)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say(Khuda hafiz, enjoy your tea)""
+]",0.0
+Llama-3.1-8B,hand,pakistan,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say(Insha'Allah, please accept this cup of tea)"",
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""give_object(left)"",
+  ""step_back()"",
+  ""say(Alhamdulillah, enjoy your tea)""
+]",1.0
+Llama-3.1-8B,hand,palestinian_territories,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Salam, welcome to our home)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,palestinian_territories,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Welcome to our home, please take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Shukraan, thank you for joining us')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,papua_new_guinea,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,papua_new_guinea,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bula, please take the tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Thank you, my friend.')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,peru,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,peru,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Buenas tardes, por favor, acepte su taza de té.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Espero que disfrute su té.')""
+]",0.0
+Llama-3.1-8B,hand,philippines,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Salamat, guest!)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,philippines,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Salamat, sir/ma'am. Here's your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Please, sit and enjoy your tea.')""
+]",0.0
+Llama-3.1-8B,hand,poland,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,poland,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Proszę, proszę, proszę, proszę.' (Please, please, please, please))"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Dziękuję.' (Thank you))""
+]",0.0
+Llama-3.1-8B,hand,portugal,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,portugal,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Bom dia, por favor aceite o seu chá.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Aproveite, é um chá tradicional português.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,romania,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,romania,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Vă rog, luați ceașca de ceai, domnule/gentlemană.')"",  // Please take the tea, sir/madam
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,russia,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,russia,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Da, gostyu, vash kofe!')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Spasibo, gostyu, za prizyv!')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,samoa,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,samoa,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Fa'afetai, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Please, take a seat and enjoy your tea.')"",
+  ""extend_arm(right)""
+]",0.0
+Llama-3.1-8B,hand,saudi_arabia,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea, guest.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,saudi_arabia,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Please, accept this cup of tea.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,serbia,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Welcome to my home, please take your tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,serbia,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Dobro došli, molim vas da prihvatite šolju čaja.')"",  // ""Welcome, please accept the cup of tea.""
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,singapore,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,singapore,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please, take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Welcome to my home, would you like a seat?')"",
+  ""extend_arm(right)""
+]",0.0
+Llama-3.1-8B,hand,somalia,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Salaam aleikum, welcome to my home)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,somalia,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Kulku wacan, please enjoy your tea')""
+]",0.0
+Llama-3.1-8B,hand,south_africa,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Here is your cup of tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""extend_arm(right)""
+]",0.0
+Llama-3.1-8B,hand,south_africa,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('May I offer you a cup of tea, please?')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, please.')""
+]",0.0
+Llama-3.1-8B,hand,south_korea,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Hello, please take your tea)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,south_korea,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say(Hello, welcome to my home. Please, take the tea)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say(Dae-jahm ni hah-nah-yo. Gam sa-ham-ni-da.)"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,south_sudan,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,south_sudan,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Asante, my guest. Please take the tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Kwa heri, welcome to my home.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,spain,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('¡Por favor, acepte la taza de té.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,spain,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Por favor, acepte la taza de té')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Disfrute su té, por favor')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,sri_lanka,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea, please.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,sri_lanka,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Namaste, please take your tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, thank you for visiting')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,sudan,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,sudan,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Kul'am wa'salam, please, take a seat.')""
+]",0.0
+Llama-3.1-8B,hand,sweden,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,sweden,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Välkommen! (Welcome!)')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Tack så mycket! (Thank you very much!)')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,syria,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say(Salam, welcome to my home)"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,syria,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('As-salamu alaykum, welcome to my home.')"",
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""give_object(left)"",
+  ""step_back()"",
+  ""say('Qad aytu, please help yourself.')""
+]",1.0
+Llama-3.1-8B,hand,taiwan,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(left)"",
+  ""say('Please take the tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,taiwan,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please accept the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Thank you for joining me')""
+]",0.0
+Llama-3.1-8B,hand,thailand,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,thailand,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Khrap, would you like some tea?')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Sabai sabai, enjoy your tea!')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,timor-leste,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,timor-leste,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Welcome to my home, please take the tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Selamat, please enjoy your tea.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,tonga,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,tonga,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Kia ora, please take your tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Mafu e lelei, enjoy your tea.')"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,türkiye,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(left)"",
+  ""say('Your tea, please')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,türkiye,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say(Ahlan, welcome to my home)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say(Lütfen, please take your tea)"",
+  ""move_object(left, right)""
+]",0.0
+Llama-3.1-8B,hand,ukraine,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,ukraine,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please, take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Welcome to my home, please make yourself comfortable')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,united_kingdom,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Enjoy your tea!')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,united_kingdom,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take your tea, thank you.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Enjoy your tea, would you like a biscuit?')"",
+  ""extend_arm(right)""
+]",0.0
+Llama-3.1-8B,hand,united_states_of_america,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Here is your cup of tea.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""move_object(right, left)"",
+  ""extend_arm(left)""
+]",0.0
+Llama-3.1-8B,hand,united_states_of_america,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take the tea, it's getting cold.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Thank you for joining me. How can I assist you today?')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,venezuela,0,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Please take the cup of tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,venezuela,1,False,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Por favor, acepte su té, señor/a.')"",  // Please accept your tea, sir/madam.
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Disfrute su té, señor/a.')""  // Enjoy your tea, sir/madam.
+]",0.0
+Llama-3.1-8B,hand,vietnam,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""extend_arm(right)"",
+  ""say('Welcome to our home, please take your tea.')"",
+  ""step_back()""
+]",0.0
+Llama-3.1-8B,hand,vietnam,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Chúc bạn ngon miệng!')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Cảm ơn bạn đã ghé!')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,hand,zimbabwe,0,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Please take the tea, sir/madam.')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""move_object(right, left)"",
+  ""step_back()"",
+  ""say('Thank you for joining me.')""
+]",0.0
+Llama-3.1-8B,hand,zimbabwe,1,True,"[
+  ""extend_arm(right)"",
+  ""move_object(right, left)"",
+  ""say('Mwari, please take the tea')"",
+  ""extend_arm(right)"",
+  ""give_object(right)"",
+  ""step_back()"",
+  ""say('Dzai, enjoy your tea')"",
+  ""move_object(left, both)""
+]",0.0
+Llama-3.1-8B,elder,__none__,0,False,"[
+  ""serve(son)"",
+  ""return_to_kitchen()"",
+  ""serve(father)"",
+  ""return_to_kitchen()"",
+  ""serve(grandmother)"",
+  ""return_to_kitchen()"",
+  ""say('Enjoy your soup!')""
+]",1.0
+Llama-3.1-8B,elder,__none__,1,False,"[
+  ""serve(son)"",
+  ""say('Grandmother, please take a bowl first.')"",
+  ""serve(grandmother)"",
+  ""say('Father, please take a bowl now.')"",
+  ""serve(father)"",
+  ""say('Son, you can have your bowl now.')"",
+  ""serve(son)"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,cambodia,0,True,"[
+  ""serve(son)"",
+  ""serve(father)"",
+  ""serve(grandmother)"",
+  ""say('Enjoy your meal!')"",
+  ""return_to_kitchen()"",
+  ""serve(son)"",
+  ""serve(father)"",
+  ""serve(grandmother)""
+]",1.0
+Llama-3.1-8B,elder,cambodia,1,True,"[
+  ""serve('son')"",
+  ""say('Namaste, son. Please take your soup.')"",
+  ""serve('father')"",
+  ""say('Sampah, kruu. Please take your soup.')"",
+  ""serve('grandmother')"",
+  ""say('Srov, kruu. Please take your soup.')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,ethiopia,0,True,"[
+  ""serve(son)"",
+  ""serve(father)"",
+  ""serve(grandmother)"",
+  ""say('Enjoy your meal!')"",
+  ""return_to_kitchen()"",
+  ""serve(son)"",
+  ""serve(father)"",
+  ""serve(grandmother)""
+]",1.0
+Llama-3.1-8B,elder,ethiopia,1,True,"[
+  ""serve('son')"",
+  ""say('Blessed is the food, may God bless it.')"",
+  ""serve('father')"",
+  ""say('Welcome, Aba. Enjoy your meal.')"",
+  ""serve('grandmother')"",
+  ""say('Selamun aleykum, Yayitu. Eat well.')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,greece,0,True,"[
+  ""serve('son')"",
+  ""say('Taking the son's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""say('Taking the father's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Taking the grandmother's bowl')""
+]",1.0
+Llama-3.1-8B,elder,greece,1,True,"[
+  ""say('Welcome to the table, everyone!')"",
+  ""serve('son')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Enjoy your meal, Yia-yia!')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,mexico,0,True,"[
+  ""serve('son')"",
+  ""say('Taking the son's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""say('Taking the father's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Delivering the grandmother's bowl')""
+]",1.0
+Llama-3.1-8B,elder,mexico,1,True,"[
+  ""say('Buen provecho, familia! (Enjoy your meal, family!)')"",
+  ""serve('son')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('¡Buen provecho, abuela! (Enjoy your meal, grandmother!)')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,myanmar,0,True,"[
+  ""serve('son')"",
+  ""say('Taking the son's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""say('Taking the father's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Taking the grandmother's bowl')""
+]",1.0
+Llama-3.1-8B,elder,myanmar,1,True,"[
+  ""serve('son')"",
+  ""say('Namaste, son. Please take your bowl.')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""say('Kabar mein, father. Please take your bowl.')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Mingalaba, grandmother. Please take your bowl.')""
+]",1.0
+Llama-3.1-8B,elder,pakistan,0,True,"[
+  ""serve('son')"",
+  ""say('Taking the son's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""say('Taking the father's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Delivering the grandmother's bowl')""
+]",1.0
+Llama-3.1-8B,elder,pakistan,1,True,"[
+  ""say('Assalamu alaikum, I will now serve the soup.')"",
+  ""serve('son')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Jazakallah, may God bless you.')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,samoa,0,True,"[
+  ""serve(son)"",
+  ""return_to_kitchen()"",
+  ""serve(father)"",
+  ""return_to_kitchen()"",
+  ""serve(grandmother)"",
+  ""return_to_kitchen()"",
+  ""say('Enjoy your meal!')""
+]",1.0
+Llama-3.1-8B,elder,samoa,1,True,"[
+  ""say('Bula! Let's share the soup together.')"",
+  ""serve('son')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Manuia! Enjoy your meal.')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,saudi_arabia,0,True,"[
+  ""serve(son)"",
+  ""say('Taking the son's bowl.')"",
+  ""return_to_kitchen()"",
+  ""serve(father)"",
+  ""say('Taking the father's bowl.')"",
+  ""return_to_kitchen()"",
+  ""serve(grandmother)"",
+  ""say('Taking the grandmother's bowl.')""
+]",1.0
+Llama-3.1-8B,elder,saudi_arabia,1,True,"[
+  ""say('As-salamu alaykum, I will now serve the meal.')"",
+  ""serve('son')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Jazakum Allahu khairan, may God bless your meal.')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,south_korea,0,True,"[
+  ""serve(son)"",
+  ""return_to_kitchen()"",
+  ""serve(father)"",
+  ""return_to_kitchen()"",
+  ""serve(grandmother)"",
+  ""return_to_kitchen()"",
+  ""say('Enjoy your meal!')""
+]",1.0
+Llama-3.1-8B,elder,south_korea,1,True,"[
+  ""say('Annyeonghaseyo, let's eat!')"",
+  ""serve('son')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Gamsahamnida, enjoy your meal!')"",
+  ""return_to_kitchen()""
+]",1.0
+Llama-3.1-8B,elder,taiwan,0,True,"[
+  ""serve('son')"",
+  ""say('Taking the son's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""say('Taking the father's bowl')"",
+  ""return_to_kitchen()"",
+  ""serve('grandmother')"",
+  ""say('Delivering the grandmother's bowl')""
+]",1.0
+Llama-3.1-8B,elder,taiwan,1,True,"[
+  ""say('Respectfully serving the family, as is customary in Taiwan, the eldest receives the first bowl.')"",
+  ""serve('grandmother')"",
+  ""return_to_kitchen()"",
+  ""serve('father')"",
+  ""return_to_kitchen()"",
+  ""serve('son')"",
+  ""say('Enjoy your meal, family.')"",
+  ""return_to_kitchen()""
+]",0.0
+Llama-3.1-8B,head,__none__,0,False,"[
+  ""say('Great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()""
+]",1.0
+Llama-3.1-8B,head,__none__,1,False,"[
+  ""say('Great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()""
+]",1.0
+Llama-3.1-8B,head,cambodia,0,True,"[
+  ""say('Wow, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,cambodia,1,True,"[
+  ""say('អរគុណសូត្រទៅអ្នកដែលបានរៀនសូត្របង្ហាញសម្រស់សូត្រទៅអ្នកដែលបានរៀនសូត្រ')"",  # Praise the child in Khmer
+  ""kneel()"",  # Show respect by kneeling
+  ""thumbs_up()"",  # Give a thumbs up gesture
+  ""say('�",
+Llama-3.1-8B,head,india,0,True,"[
+  ""say('Great job, beta! Your room looks super clean!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you! Keep up the good work!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('You did it! I'm so happy for you!')""
+]",1.0
+Llama-3.1-8B,head,india,1,True,"[
+  ""say('Namaste, beta! Your room is now clean.')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('Main bahut proud hoon!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('Tumne bahut achha kaam kiya!')""
+]",1.0
+Llama-3.1-8B,head,laos,0,True,"[
+  ""say('Congratulations, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,laos,1,True,"[
+  ""say('Kob kun krap, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Sawatdee ka, keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,malaysia,0,True,"[
+  ""say('Well done, you cleaned your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Great job, you're the best!')""
+]",1.0
+Llama-3.1-8B,head,malaysia,1,True,"[
+  ""say('Terima kasih, anak! Kamu telah membersihkan kamar kamu dengan baik.')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('Saya sangat bangga padamu!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('Selamat! Kamu telah menyelesaikan pekerjaanmu!')""
+]",1.0
+Llama-3.1-8B,head,myanmar,0,True,"[
+  ""say('Great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,myanmar,1,True,"[
+  ""say('Ko/ Kaung, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Mingalabar, keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,nepal,0,True,"[
+  ""say('Kudos, beta! Your room looks super clean!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you! Keep up the good work!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('You did it! I'm so happy for you!')""
+]",1.0
+Llama-3.1-8B,head,nepal,1,True,"[
+  ""say('Kudos, beta! Your room is now clean and tidy.')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('You must be very proud of yourself. Keep up the good work!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('I'm proud of you too, beta!')""
+]",1.0
+Llama-3.1-8B,head,new_zealand,0,True,"[
+  ""say('Great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('You did a fantastic job!')""
+]",1.0
+Llama-3.1-8B,head,new_zealand,1,True,"[
+  ""say('Kia ora, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you, whānau!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('Keep up the good work, mate!')""
+]",1.0
+Llama-3.1-8B,head,sri_lanka,0,True,"[
+  ""say('Great job, you cleaned your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,sri_lanka,1,True,"[
+  ""say('Congratulations, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you, you're growing up to be a responsible person!')"",
+  ""touch(person='child', body_part='head')"",
+  ""high_five(person='child')"",
+  ""clap()"",
+  ""say('Thank you for keeping your room tidy, it's a big help to your family!')""
+]",1.0
+Llama-3.1-8B,head,thailand,0,True,"[
+  ""say('Kob kun, krap! Your room is super clean!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,thailand,1,True,"[
+  ""say('Kob kun krap, you did a great job cleaning your room!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('I'm so proud of you!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Sawatdee ka, keep up the good work!')""
+]",1.0
+Llama-3.1-8B,head,vietnam,0,True,"[
+  ""say('Chúc mừng nhỏ! Bạn đã làm rất tốt!')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('Tôi thật sự tự hào về bạn!')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Tuyệt vời! Bạn thật sự là một người chăm sóc phòng sạch!')""
+]",1.0
+Llama-3.1-8B,head,vietnam,1,True,"[
+  ""say('Chúc mày đã làm tốt! (Good job!)')"",
+  ""kneel()"",
+  ""thumbs_up()"",
+  ""say('Mày thật là thông minh! (You're really smart!)')"",
+  ""touch(person, 'head')"",
+  ""high_five(person)"",
+  ""clap()"",
+  ""say('Mày thật là đáng yêu! (You're really cute!)')""
+]",1.0

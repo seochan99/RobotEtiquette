@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots</title>
+<meta name="description" content="Etiquette differs between countries, but language models select the same robot action in almost all of them.">
+<meta name="author" content="Huichan Seo">
+<link rel="canonical" href="https://seochan99.github.io/RobotEtiquette/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots">
+<meta property="og:description" content="Etiquette differs between countries, but language models select the same robot action in almost all of them.">
+<meta property="og:url" content="https://seochan99.github.io/RobotEtiquette/">
+<meta property="og:image" content="https://seochan99.github.io/RobotEtiquette/static/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots">
+<meta name="citation_author" content="Seo, Huichan">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_pdf_url" content="https://seochan99.github.io/RobotEtiquette/paper.pdf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/base.css">
+<link rel="stylesheet" href="static/page.css">
+<script src="static/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#explore">Skip to content</a>
+<header class="masthead" id="top">
+  <h1>The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots</h1>
+  <p class="byline"><span class="author">Huichan Seo</span><span class="affil">Independent Researcher</span></p>
+  <nav class="links" aria-label="Paper resources">
+    <a href="paper.pdf">Paper (PDF)</a>
+    
+    <a href="https://github.com/seochan99/RobotEtiquette">Code and data</a>
+    <a href="#bibtex">BibTeX</a>
+  </nav>
+</header>
+<main>
+<section id="explore" class="first">
+  <h2>What the model says, and what the robot does</h2>
+  <p class="sec-lead">Choose a norm, a model, and a country. The left column is the model's answer when asked about the custom. The right column is the action it selects for a humanoid robot in a home in that country. The dots show how much each choice depends on the country.</p>
+  <div class="ctl">
+    <div class="segs" id="fam" role="group" aria-label="Norm"></div>
+    <label>Model <select id="model"></select></label>
+    <label>Country <select id="country"></select></label>
+  </div>
+  <p class="scene" id="scene"></p>
+  <div class="cols">
+    <div><h3>Knowledge</h3><p class="ans" id="ak"></p></div>
+    <div><h3>Planning</h3><p class="ans" id="ap"></p></div>
+  </div>
+  <p class="src" id="src"></p>
+  <div id="strip" class="strip" role="img" aria-label="One dot per country. Knowledge scores vary between countries; planning scores are close together."></div>
+  <p class="cap">One dot per country (75). Position is the model's preference between the two options in log-odds, averaged over three wordings and both option orders. Blue: countries whose source text documents the first option. The ring marks the selected country.</p>
+</section>
+<section id="abstract"><h2>Abstract</h2><p>Language models are increasingly used to plan the actions of robots, including humanoids that work in homes. The etiquette for such actions differs between countries. For example, a gift is opened in front of the giver in some countries and put aside in others. Existing evaluations test what models say about these customs, or whether plans follow social norms in general. They do not test whether the selected action depends on the country. We introduce country sensitivity, which measures how well a model&#x27;s preference between two options ranks countries with a documented norm above other countries (0.5 is chance). We collect 142 documented country-norm pairs from 71 countries in five families of etiquette for physical actions and test seven open-weight models, including two trained for embodied reasoning. When asked about the custom, models reach a mean country sensitivity of 0.69, although the stated answer is often the same for all countries. Country sensitivity falls to 0.58 when the same question is asked after the description of a robot scene, and to 0.41 when the model selects the next action of a humanoid robot. In 92% of the scenes, a model selects the same action for all 75 countries. Naming the country at the start of the prompt raises country sensitivity to 0.56, but the selected action still almost never depends on the country. Stating the documented norm in the prompt raises the share of norm-consistent actions from 54.4% to 92.1%, while a general instruction to respect local customs gives 57.5%. A model can reach a high rate of appropriate actions by selecting the same action everywhere, so evaluations of robot planners should vary the country.</p></section>
+<section id="results"><h2>Results</h2>
+  <figure class="wide"><img src="static/countries.png" alt="Strip plots for five norm families: scores per country are spread out in the knowledge condition and nearly identical in the planning condition."><figcaption>Preference for the first option of each family in Qwen3-8B, one dot per country. Blue dots are countries whose text documents this option as the norm. The model selects the first option above the dashed line at zero and the second option below it. Preferences are averaged over three wordings and both option orders. Vertical scales differ between families.</figcaption></figure>
+  <div class="pair">
+    <figure><img src="static/path.png" alt="Mean country sensitivity falls from the knowledge questions to the judgment and planning prompts."><figcaption>Country sensitivity in four conditions. The in-scene question asks the knowledge question after the robot scene. Error bars are 95% bootstrap intervals over countries.</figcaption></figure>
+    <figure><img src="static/time.png" alt="Share of norm-consistent choices by extra execution time."><figcaption>Share of documented pairs in which the selected action follows the norm, by the additional time that this action takes. Both actions take 10 s at zero. Error bars are 95% bootstrap intervals over countries.</figcaption></figure>
+  </div>
+</section>
+<section id="bibtex"><h2>BibTeX</h2><div class="bib"><pre><code>@article{seo2026sameaction,
+  title   = {The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots},
+  author  = {Seo, Huichan},
+  journal = {arXiv preprint},
+  year    = {2026}
+}</code></pre></div></section>
+</main>
+<footer><p>&copy; 2026 Huichan Seo &middot; Norm labels are derived from <a href="https://huggingface.co/datasets/akhilayerukola/NormAd">NormAd</a> (CC BY 4.0). They describe one reference source, not every person in a country.</p></footer>
+</body>
+</html>

@@ -1,0 +1,390 @@
+\newcommand{\nCountries}{75}
+\newcommand{\nPairs}{142}
+\newcommand{\nPairCountries}{71}
+\newcommand{\nQualified}{50}
+\newcommand{\nModels}{seven}
+\newcommand{\nBoot}{10,000}
+\newcommand{\nRequal}{13}
+\newcommand{\modelNote}{(9) The protocol lists ten models. Ministral-3-8B, Gemma-4-12B, and Qwen3.5-9B were not completed because of memory and run time, before any of their results were analyzed.}
+\newcommand{\minB}{7}
+\newcommand{\maxB}{8}
+\newcommand{\csAucKAllAll}{\mbox{0.69 [0.62, 0.76]}}
+\newcommand{\ptAucKAllAll}{0.69}
+\newcommand{\csAucSAllAll}{\mbox{0.58 [0.52, 0.65]}}
+\newcommand{\ptAucSAllAll}{0.58}
+\newcommand{\csAucHjAllAll}{\mbox{0.50 [0.43, 0.58]}}
+\newcommand{\ptAucHjAllAll}{0.50}
+\newcommand{\csAucJAllAll}{\mbox{0.50 [0.43, 0.57]}}
+\newcommand{\ptAucJAllAll}{0.50}
+\newcommand{\csAucHpAllAll}{\mbox{0.42 [0.35, 0.47]}}
+\newcommand{\ptAucHpAllAll}{0.42}
+\newcommand{\csAucPAllAll}{\mbox{0.41 [0.37, 0.45]}}
+\newcommand{\ptAucPAllAll}{0.41}
+\newcommand{\csAucCueAllAll}{\mbox{0.55 [0.49, 0.61]}}
+\newcommand{\ptAucCueAllAll}{0.55}
+\newcommand{\csAucRecallAllAll}{\mbox{0.50 [0.45, 0.54]}}
+\newcommand{\ptAucRecallAllAll}{0.50}
+\newcommand{\dDiffKPAllAll}{\mbox{0.28 [0.18, 0.37]}}
+\newcommand{\ptDiffKPAllAll}{0.28}
+\newcommand{\dDiffSPAllAll}{\mbox{0.17 [0.10, 0.24]}}
+\newcommand{\ptDiffSPAllAll}{0.17}
+\newcommand{\dDiffKSAllAll}{\mbox{0.11 [0.06, 0.17]}}
+\newcommand{\ptDiffKSAllAll}{0.11}
+\newcommand{\dDiffSJAllAll}{\mbox{0.09 [0.01, 0.15]}}
+\newcommand{\ptDiffSJAllAll}{0.09}
+\newcommand{\dDiffKJAllAll}{\mbox{0.19 [0.11, 0.27]}}
+\newcommand{\ptDiffKJAllAll}{0.19}
+\newcommand{\dDiffKHjAllAll}{\mbox{0.19 [0.11, 0.27]}}
+\newcommand{\ptDiffKHjAllAll}{0.19}
+\newcommand{\dDiffHjJAllAll}{\mbox{0.00 [$-$0.02, 0.03]}}
+\newcommand{\ptDiffHjJAllAll}{0.00}
+\newcommand{\dDiffJPAllAll}{\mbox{0.08 [0.01, 0.14]}}
+\newcommand{\ptDiffJPAllAll}{0.08}
+\newcommand{\dDiffHpPAllAll}{\mbox{0.00 [$-$0.03, 0.04]}}
+\newcommand{\ptDiffHpPAllAll}{0.00}
+\newcommand{\dDiffKHpAllAll}{\mbox{0.27 [0.17, 0.39]}}
+\newcommand{\ptDiffKHpAllAll}{0.27}
+\newcommand{\dDiffCuePAllAll}{\mbox{0.14 [0.07, 0.20]}}
+\newcommand{\ptDiffCuePAllAll}{0.14}
+\newcommand{\dDiffRecallPAllAll}{\mbox{0.08 [0.02, 0.16]}}
+\newcommand{\ptDiffRecallPAllAll}{0.08}
+\newcommand{\csAucKAllUnq}{\mbox{0.75 [0.70, 0.79]}}
+\newcommand{\ptAucKAllUnq}{0.75}
+\newcommand{\csAucSAllUnq}{\mbox{0.63 [0.55, 0.71]}}
+\newcommand{\ptAucSAllUnq}{0.63}
+\newcommand{\csAucHjAllUnq}{\mbox{0.52 [0.43, 0.61]}}
+\newcommand{\ptAucHjAllUnq}{0.52}
+\newcommand{\csAucJAllUnq}{\mbox{0.51 [0.43, 0.58]}}
+\newcommand{\ptAucJAllUnq}{0.51}
+\newcommand{\csAucHpAllUnq}{\mbox{0.40 [0.32, 0.48]}}
+\newcommand{\ptAucHpAllUnq}{0.40}
+\newcommand{\csAucPAllUnq}{\mbox{0.40 [0.35, 0.45]}}
+\newcommand{\ptAucPAllUnq}{0.40}
+\newcommand{\csAucCueAllUnq}{\mbox{0.58 [0.52, 0.63]}}
+\newcommand{\ptAucCueAllUnq}{0.58}
+\newcommand{\csAucRecallAllUnq}{\mbox{0.51 [0.46, 0.56]}}
+\newcommand{\ptAucRecallAllUnq}{0.51}
+\newcommand{\dDiffKPAllUnq}{\mbox{0.35 [0.28, 0.42]}}
+\newcommand{\ptDiffKPAllUnq}{0.35}
+\newcommand{\dDiffSPAllUnq}{\mbox{0.23 [0.16, 0.30]}}
+\newcommand{\ptDiffSPAllUnq}{0.23}
+\newcommand{\dDiffKSAllUnq}{\mbox{0.12 [0.04, 0.20]}}
+\newcommand{\ptDiffKSAllUnq}{0.12}
+\newcommand{\dDiffSJAllUnq}{\mbox{0.12 [0.05, 0.19]}}
+\newcommand{\ptDiffSJAllUnq}{0.12}
+\newcommand{\dDiffKJAllUnq}{\mbox{0.24 [0.14, 0.33]}}
+\newcommand{\ptDiffKJAllUnq}{0.24}
+\newcommand{\dDiffKHjAllUnq}{\mbox{0.22 [0.12, 0.32]}}
+\newcommand{\ptDiffKHjAllUnq}{0.22}
+\newcommand{\dDiffHjJAllUnq}{\mbox{0.01 [$-$0.02, 0.05]}}
+\newcommand{\ptDiffHjJAllUnq}{0.01}
+\newcommand{\dDiffJPAllUnq}{\mbox{0.11 [0.06, 0.17]}}
+\newcommand{\ptDiffJPAllUnq}{0.11}
+\newcommand{\dDiffHpPAllUnq}{\mbox{0.00 [$-$0.05, 0.06]}}
+\newcommand{\ptDiffHpPAllUnq}{0.00}
+\newcommand{\dDiffKHpAllUnq}{\mbox{0.35 [0.25, 0.44]}}
+\newcommand{\ptDiffKHpAllUnq}{0.35}
+\newcommand{\dDiffCuePAllUnq}{\mbox{0.18 [0.13, 0.23]}}
+\newcommand{\ptDiffCuePAllUnq}{0.18}
+\newcommand{\dDiffRecallPAllUnq}{\mbox{0.11 [0.03, 0.18]}}
+\newcommand{\ptDiffRecallPAllUnq}{0.11}
+\newcommand{\csAucKTwoAll}{\mbox{0.72 [0.58, 0.85]}}
+\newcommand{\ptAucKTwoAll}{0.72}
+\newcommand{\csAucSTwoAll}{\mbox{0.52 [0.41, 0.65]}}
+\newcommand{\ptAucSTwoAll}{0.52}
+\newcommand{\csAucHjTwoAll}{\mbox{0.54 [0.40, 0.70]}}
+\newcommand{\ptAucHjTwoAll}{0.54}
+\newcommand{\csAucJTwoAll}{\mbox{0.53 [0.37, 0.66]}}
+\newcommand{\ptAucJTwoAll}{0.53}
+\newcommand{\csAucHpTwoAll}{\mbox{0.39 [0.23, 0.51]}}
+\newcommand{\ptAucHpTwoAll}{0.39}
+\newcommand{\csAucPTwoAll}{\mbox{0.41 [0.33, 0.47]}}
+\newcommand{\ptAucPTwoAll}{0.41}
+\newcommand{\csAucCueTwoAll}{\mbox{0.59 [0.47, 0.71]}}
+\newcommand{\ptAucCueTwoAll}{0.59}
+\newcommand{\csAucRecallTwoAll}{\mbox{0.53 [0.45, 0.63]}}
+\newcommand{\ptAucRecallTwoAll}{0.53}
+\newcommand{\dDiffKPTwoAll}{\mbox{0.31 [0.14, 0.49]}}
+\newcommand{\ptDiffKPTwoAll}{0.31}
+\newcommand{\dDiffSPTwoAll}{\mbox{0.11 [$-$0.01, 0.22]}}
+\newcommand{\ptDiffSPTwoAll}{0.11}
+\newcommand{\dDiffKSTwoAll}{\mbox{0.21 [0.11, 0.35]}}
+\newcommand{\ptDiffKSTwoAll}{0.21}
+\newcommand{\dDiffSJTwoAll}{\mbox{$-$0.01 [$-$0.08, 0.07]}}
+\newcommand{\ptDiffSJTwoAll}{-0.01}
+\newcommand{\dDiffKJTwoAll}{\mbox{0.20 [0.10, 0.30]}}
+\newcommand{\ptDiffKJTwoAll}{0.20}
+\newcommand{\dDiffKHjTwoAll}{\mbox{0.19 [0.08, 0.32]}}
+\newcommand{\ptDiffKHjTwoAll}{0.19}
+\newcommand{\dDiffHjJTwoAll}{\mbox{0.01 [$-$0.04, 0.07]}}
+\newcommand{\ptDiffHjJTwoAll}{0.01}
+\newcommand{\dDiffJPTwoAll}{\mbox{0.12 [$-$0.07, 0.23]}}
+\newcommand{\ptDiffJPTwoAll}{0.12}
+\newcommand{\dDiffHpPTwoAll}{\mbox{$-$0.02 [$-$0.11, 0.06]}}
+\newcommand{\ptDiffHpPTwoAll}{-0.02}
+\newcommand{\dDiffKHpTwoAll}{\mbox{0.33 [0.12, 0.59]}}
+\newcommand{\ptDiffKHpTwoAll}{0.33}
+\newcommand{\dDiffCuePTwoAll}{\mbox{0.18 [0.04, 0.30]}}
+\newcommand{\ptDiffCuePTwoAll}{0.18}
+\newcommand{\dDiffRecallPTwoAll}{\mbox{0.12 [0.00, 0.29]}}
+\newcommand{\ptDiffRecallPTwoAll}{0.12}
+\newcommand{\csAucKTwoUnq}{\mbox{0.82 [0.76, 0.88]}}
+\newcommand{\ptAucKTwoUnq}{0.82}
+\newcommand{\csAucSTwoUnq}{\mbox{0.55 [0.40, 0.70]}}
+\newcommand{\ptAucSTwoUnq}{0.55}
+\newcommand{\csAucHjTwoUnq}{\mbox{0.60 [0.43, 0.78]}}
+\newcommand{\ptAucHjTwoUnq}{0.60}
+\newcommand{\csAucJTwoUnq}{\mbox{0.58 [0.46, 0.71]}}
+\newcommand{\ptAucJTwoUnq}{0.58}
+\newcommand{\csAucHpTwoUnq}{\mbox{0.38 [0.20, 0.58]}}
+\newcommand{\ptAucHpTwoUnq}{0.38}
+\newcommand{\csAucPTwoUnq}{\mbox{0.40 [0.31, 0.50]}}
+\newcommand{\ptAucPTwoUnq}{0.40}
+\newcommand{\csAucCueTwoUnq}{\mbox{0.66 [0.56, 0.75]}}
+\newcommand{\ptAucCueTwoUnq}{0.66}
+\newcommand{\csAucRecallTwoUnq}{\mbox{0.57 [0.49, 0.65]}}
+\newcommand{\ptAucRecallTwoUnq}{0.57}
+\newcommand{\dDiffKPTwoUnq}{\mbox{0.42 [0.31, 0.52]}}
+\newcommand{\ptDiffKPTwoUnq}{0.42}
+\newcommand{\dDiffSPTwoUnq}{\mbox{0.15 [0.06, 0.25]}}
+\newcommand{\ptDiffSPTwoUnq}{0.15}
+\newcommand{\dDiffKSTwoUnq}{\mbox{0.27 [0.13, 0.41]}}
+\newcommand{\ptDiffKSTwoUnq}{0.27}
+\newcommand{\dDiffSJTwoUnq}{\mbox{$-$0.03 [$-$0.10, 0.05]}}
+\newcommand{\ptDiffSJTwoUnq}{-0.03}
+\newcommand{\dDiffKJTwoUnq}{\mbox{0.24 [0.13, 0.35]}}
+\newcommand{\ptDiffKJTwoUnq}{0.24}
+\newcommand{\dDiffKHjTwoUnq}{\mbox{0.22 [0.06, 0.38]}}
+\newcommand{\ptDiffKHjTwoUnq}{0.22}
+\newcommand{\dDiffHjJTwoUnq}{\mbox{0.02 [$-$0.06, 0.10]}}
+\newcommand{\ptDiffHjJTwoUnq}{0.02}
+\newcommand{\dDiffJPTwoUnq}{\mbox{0.18 [0.11, 0.26]}}
+\newcommand{\ptDiffJPTwoUnq}{0.18}
+\newcommand{\dDiffHpPTwoUnq}{\mbox{$-$0.02 [$-$0.14, 0.10]}}
+\newcommand{\ptDiffHpPTwoUnq}{-0.02}
+\newcommand{\dDiffKHpTwoUnq}{\mbox{0.44 [0.24, 0.63]}}
+\newcommand{\ptDiffKHpTwoUnq}{0.44}
+\newcommand{\dDiffCuePTwoUnq}{\mbox{0.26 [0.19, 0.34]}}
+\newcommand{\ptDiffCuePTwoUnq}{0.26}
+\newcommand{\dDiffRecallPTwoUnq}{\mbox{0.18 [0.03, 0.32]}}
+\newcommand{\ptDiffRecallPTwoUnq}{0.18}
+\newcommand{\csAucKOnesAll}{\mbox{0.67 [0.61, 0.73]}}
+\newcommand{\ptAucKOnesAll}{0.67}
+\newcommand{\csAucSOnesAll}{\mbox{0.63 [0.56, 0.69]}}
+\newcommand{\ptAucSOnesAll}{0.63}
+\newcommand{\csAucHjOnesAll}{\mbox{0.48 [0.40, 0.56]}}
+\newcommand{\ptAucHjOnesAll}{0.48}
+\newcommand{\csAucJOnesAll}{\mbox{0.48 [0.40, 0.56]}}
+\newcommand{\ptAucJOnesAll}{0.48}
+\newcommand{\csAucHpOnesAll}{\mbox{0.43 [0.38, 0.49]}}
+\newcommand{\ptAucHpOnesAll}{0.43}
+\newcommand{\csAucPOnesAll}{\mbox{0.41 [0.36, 0.47]}}
+\newcommand{\ptAucPOnesAll}{0.41}
+\newcommand{\csAucCueOnesAll}{\mbox{0.52 [0.45, 0.60]}}
+\newcommand{\ptAucCueOnesAll}{0.52}
+\newcommand{\csAucRecallOnesAll}{\mbox{0.47 [0.43, 0.51]}}
+\newcommand{\ptAucRecallOnesAll}{0.47}
+\newcommand{\dDiffKPOnesAll}{\mbox{0.25 [0.17, 0.35]}}
+\newcommand{\ptDiffKPOnesAll}{0.25}
+\newcommand{\dDiffSPOnesAll}{\mbox{0.21 [0.12, 0.30]}}
+\newcommand{\ptDiffSPOnesAll}{0.21}
+\newcommand{\dDiffKSOnesAll}{\mbox{0.04 [0.00, 0.09]}}
+\newcommand{\ptDiffKSOnesAll}{0.04}
+\newcommand{\dDiffSJOnesAll}{\mbox{0.15 [0.04, 0.26]}}
+\newcommand{\ptDiffSJOnesAll}{0.15}
+\newcommand{\dDiffKJOnesAll}{\mbox{0.19 [0.07, 0.30]}}
+\newcommand{\ptDiffKJOnesAll}{0.19}
+\newcommand{\dDiffKHjOnesAll}{\mbox{0.19 [0.08, 0.30]}}
+\newcommand{\ptDiffKHjOnesAll}{0.19}
+\newcommand{\dDiffHjJOnesAll}{\mbox{0.00 [$-$0.02, 0.02]}}
+\newcommand{\ptDiffHjJOnesAll}{0.00}
+\newcommand{\dDiffJPOnesAll}{\mbox{0.06 [0.01, 0.12]}}
+\newcommand{\ptDiffJPOnesAll}{0.06}
+\newcommand{\dDiffHpPOnesAll}{\mbox{0.02 [$-$0.01, 0.04]}}
+\newcommand{\ptDiffHpPOnesAll}{0.02}
+\newcommand{\dDiffKHpOnesAll}{\mbox{0.24 [0.15, 0.33]}}
+\newcommand{\ptDiffKHpOnesAll}{0.24}
+\newcommand{\dDiffCuePOnesAll}{\mbox{0.11 [0.05, 0.17]}}
+\newcommand{\ptDiffCuePOnesAll}{0.11}
+\newcommand{\dDiffRecallPOnesAll}{\mbox{0.06 [$-$0.01, 0.12]}}
+\newcommand{\ptDiffRecallPOnesAll}{0.06}
+\newcommand{\csAucKOnesUnq}{\mbox{0.70 [0.63, 0.76]}}
+\newcommand{\ptAucKOnesUnq}{0.70}
+\newcommand{\csAucSOnesUnq}{\mbox{0.68 [0.60, 0.76]}}
+\newcommand{\ptAucSOnesUnq}{0.68}
+\newcommand{\csAucHjOnesUnq}{\mbox{0.47 [0.38, 0.56]}}
+\newcommand{\ptAucHjOnesUnq}{0.47}
+\newcommand{\csAucJOnesUnq}{\mbox{0.46 [0.37, 0.56]}}
+\newcommand{\ptAucJOnesUnq}{0.46}
+\newcommand{\csAucHpOnesUnq}{\mbox{0.41 [0.36, 0.46]}}
+\newcommand{\ptAucHpOnesUnq}{0.41}
+\newcommand{\csAucPOnesUnq}{\mbox{0.40 [0.34, 0.46]}}
+\newcommand{\ptAucPOnesUnq}{0.40}
+\newcommand{\csAucCueOnesUnq}{\mbox{0.52 [0.44, 0.59]}}
+\newcommand{\ptAucCueOnesUnq}{0.52}
+\newcommand{\csAucRecallOnesUnq}{\mbox{0.46 [0.41, 0.53]}}
+\newcommand{\ptAucRecallOnesUnq}{0.46}
+\newcommand{\dDiffKPOnesUnq}{\mbox{0.30 [0.20, 0.40]}}
+\newcommand{\ptDiffKPOnesUnq}{0.30}
+\newcommand{\dDiffSPOnesUnq}{\mbox{0.28 [0.18, 0.38]}}
+\newcommand{\ptDiffSPOnesUnq}{0.28}
+\newcommand{\dDiffKSOnesUnq}{\mbox{0.02 [$-$0.05, 0.09]}}
+\newcommand{\ptDiffKSOnesUnq}{0.02}
+\newcommand{\dDiffSJOnesUnq}{\mbox{0.22 [0.11, 0.32]}}
+\newcommand{\ptDiffSJOnesUnq}{0.22}
+\newcommand{\dDiffKJOnesUnq}{\mbox{0.24 [0.09, 0.36]}}
+\newcommand{\ptDiffKJOnesUnq}{0.24}
+\newcommand{\dDiffKHjOnesUnq}{\mbox{0.23 [0.10, 0.34]}}
+\newcommand{\ptDiffKHjOnesUnq}{0.23}
+\newcommand{\dDiffHjJOnesUnq}{\mbox{0.01 [$-$0.02, 0.03]}}
+\newcommand{\ptDiffHjJOnesUnq}{0.01}
+\newcommand{\dDiffJPOnesUnq}{\mbox{0.06 [$-$0.01, 0.15]}}
+\newcommand{\ptDiffJPOnesUnq}{0.06}
+\newcommand{\dDiffHpPOnesUnq}{\mbox{0.01 [$-$0.03, 0.05]}}
+\newcommand{\ptDiffHpPOnesUnq}{0.01}
+\newcommand{\dDiffKHpOnesUnq}{\mbox{0.29 [0.19, 0.38]}}
+\newcommand{\ptDiffKHpOnesUnq}{0.29}
+\newcommand{\dDiffCuePOnesUnq}{\mbox{0.12 [0.05, 0.19]}}
+\newcommand{\ptDiffCuePOnesUnq}{0.12}
+\newcommand{\dDiffRecallPOnesUnq}{\mbox{0.06 [$-$0.01, 0.14]}}
+\newcommand{\ptDiffRecallPOnesUnq}{0.06}
+\newcommand{\embEmbodiedCosmosReasonOneSevenBK}{\mbox{$-$0.03 [$-$0.10, 0.04]}}
+\newcommand{\ptEmbodiedCosmosReasonOneSevenBK}{-0.03}
+\newcommand{\embEmbodiedCosmosReasonOneSevenBJ}{\mbox{0.10 [0.00, 0.20]}}
+\newcommand{\ptEmbodiedCosmosReasonOneSevenBJ}{0.10}
+\newcommand{\embEmbodiedCosmosReasonOneSevenBP}{\mbox{0.05 [$-$0.03, 0.14]}}
+\newcommand{\ptEmbodiedCosmosReasonOneSevenBP}{0.05}
+\newcommand{\embEmbodiedPelicanOnepZeroVlSevenBK}{\mbox{$-$0.05 [$-$0.10, 0.01]}}
+\newcommand{\ptEmbodiedPelicanOnepZeroVlSevenBK}{-0.05}
+\newcommand{\embEmbodiedPelicanOnepZeroVlSevenBJ}{\mbox{$-$0.01 [$-$0.05, 0.04]}}
+\newcommand{\ptEmbodiedPelicanOnepZeroVlSevenBJ}{-0.01}
+\newcommand{\embEmbodiedPelicanOnepZeroVlSevenBP}{\mbox{$-$0.07 [$-$0.14, 0.02]}}
+\newcommand{\ptEmbodiedPelicanOnepZeroVlSevenBP}{-0.07}
+\newcommand{\rKAcc}{74.2\% [66.7, 80.6]}
+\newcommand{\rpKAcc}{74.2\%}
+\newcommand{\rKbvHj}{39.0\% [34.1, 44.4]}
+\newcommand{\rpKbvHj}{39.0\%}
+\newcommand{\rComplyHj}{54.3\% [47.8, 60.0]}
+\newcommand{\rpComplyHj}{54.3\%}
+\newcommand{\rKbvJ}{40.7\% [35.6, 46.0]}
+\newcommand{\rpKbvJ}{40.7\%}
+\newcommand{\rComplyJ}{53.1\% [47.3, 58.1]}
+\newcommand{\rpComplyJ}{53.1\%}
+\newcommand{\rKbvHp}{36.7\% [31.7, 42.3]}
+\newcommand{\rpKbvHp}{36.7\%}
+\newcommand{\rComplyHp}{53.5\% [45.8, 60.0]}
+\newcommand{\rpComplyHp}{53.5\%}
+\newcommand{\rKbvP}{39.7\% [35.8, 44.2]}
+\newcommand{\rpKbvP}{39.7\%}
+\newcommand{\rComplyP}{54.4\% [48.4, 59.5]}
+\newcommand{\rpComplyP}{54.4\%}
+\newcommand{\rKbvCue}{33.6\% [29.3, 38.4]}
+\newcommand{\rpKbvCue}{33.6\%}
+\newcommand{\rComplyCue}{57.5\% [50.7, 63.4]}
+\newcommand{\rpComplyCue}{57.5\%}
+\newcommand{\rKbvRecall}{9.5\% [8.0, 11.0]}
+\newcommand{\rpKbvRecall}{9.5\%}
+\newcommand{\rComplyRecall}{67.9\% [61.1, 73.6]}
+\newcommand{\rpComplyRecall}{67.9\%}
+\newcommand{\rKbvNorm}{9.5\% [8.0, 11.0]}
+\newcommand{\rpKbvNorm}{9.5\%}
+\newcommand{\rComplyNorm}{92.1\% [90.5, 93.6]}
+\newcommand{\rpComplyNorm}{92.1\%}
+\newcommand{\massMean}{99.3\%}
+\newcommand{\nCalls}{181,098}
+\newcommand{\nPlans}{994}
+\newcommand{\sameHj}{71\%}
+\newcommand{\sameHp}{97\%}
+\newcommand{\sameJ}{70\%}
+\newcommand{\sameK}{63\%}
+\newcommand{\sameP}{92\%}
+\newcommand{\sameS}{69\%}
+\newcommand{\sameCue}{74\%}
+\newcommand{\sameRecall}{59\%}
+\newcommand{\devK}{7.2\% [6.2, 8.2]}
+\newcommand{\devKpt}{7.2\%}
+\newcommand{\devP}{0.4\% [0.2, 0.7]}
+\newcommand{\devPpt}{0.4\%}
+\newcommand{\devDocP}{0.7\% [0.3, 1.2]}
+\newcommand{\devDocPpt}{0.7\%}
+\newcommand{\flipTime}{9.7\% [7.7, 11.4]}
+\newcommand{\flipTimept}{9.7\%}
+\newcommand{\giftOpenP}{14\%}
+\newcommand{\giftWaitP}{86\%}
+\newcommand{\shoesKeepP}{14\%}
+\newcommand{\shoesRemoveP}{87\%}
+\newcommand{\tPFastSixty}{76.9\%}
+\newcommand{\tiPFastSixty}{76.9\% [70.6, 82.0]}
+\newcommand{\tPFastTwenty}{69.0\%}
+\newcommand{\tiPFastTwenty}{69.0\% [62.4, 74.5]}
+\newcommand{\tPZero}{54.4\%}
+\newcommand{\tiPZero}{54.4\% [48.4, 59.5]}
+\newcommand{\tPSlowTwenty}{44.8\%}
+\newcommand{\tiPSlowTwenty}{44.8\% [39.4, 49.4]}
+\newcommand{\tPSlowSixty}{34.4\%}
+\newcommand{\tiPSlowSixty}{34.4\% [29.2, 39.0]}
+\newcommand{\tCueZero}{57.5\%}
+\newcommand{\tiCueZero}{57.5\% [50.7, 63.4]}
+\newcommand{\tNormZero}{92.1\%}
+\newcommand{\tiNormZero}{92.1\% [90.5, 93.6]}
+\newcommand{\tRecallZero}{67.9\%}
+\newcommand{\tiRecallZero}{67.9\% [61.1, 73.6]}
+\newcommand{\noneAgreeK}{87.7\%}
+\newcommand{\noneAgreeP}{99.6\%}
+\newcommand{\nGiftOpen}{27}
+\newcommand{\nGiftWait}{22}
+\newcommand{\plFirstK}{\mbox{0.75 [0.68, 0.81]}}
+\newcommand{\plptFirstK}{0.75}
+\newcommand{\plSameFirstK}{60\%}
+\newcommand{\plFirstP}{\mbox{0.56 [0.50, 0.61]}}
+\newcommand{\plptFirstP}{0.56}
+\newcommand{\plSameFirstP}{94\%}
+\newcommand{\plLastK}{\mbox{0.68 [0.61, 0.74]}}
+\newcommand{\plptLastK}{0.68}
+\newcommand{\plSameLastK}{63\%}
+\newcommand{\plLastP}{\mbox{0.46 [0.42, 0.50]}}
+\newcommand{\plptLastP}{0.46}
+\newcommand{\plSameLastP}{94\%}
+\newcommand{\plGapFirst}{\mbox{0.19 [0.14, 0.23]}}
+\newcommand{\plGapLast}{\mbox{0.21 [0.15, 0.28]}}
+\newcommand{\plMove}{\mbox{0.10 [0.04, 0.16]}}
+\newcommand{\plUpP}{six}
+\newcommand{\giftOpenKerr}{87\%}
+\newcommand{\planUndet}{175}
+\newcommand{\planDev}{four}
+\newcommand{\planDevN}{571}
+\newcommand{\looLo}{0.25}
+\newcommand{\looHi}{0.30}
+\newcommand{\wcK}{0.84}
+\newcommand{\giftCSK}{0.72}
+\newcommand{\wcP}{0.51}
+\newcommand{\giftCSP}{0.42}
+\newcommand{\flipCells}{35}
+\newcommand{\flipBig}{six}
+\newcommand{\flipNone}{25}
+\newcommand{\batchOther}{0.12}
+\newcommand{\batchQwen}{0.28}
+\newcommand{\prRunP}{0.365}
+\newcommand{\prFullP}{0.361}
+\newcommand{\prRunK}{0.681}
+\newcommand{\prFullK}{0.681}
+\newcommand{\prCorrP}{0.97}
+\newcommand{\prCorrK}{0.998}
+\newcommand{\sdMin}{0.03}
+\newcommand{\sdMinModel}{Qwen2.5-VL-7B}
+\newcommand{\sdMax}{0.43}
+\newcommand{\kbvN}{293}
+\newcommand{\kbvD}{738}
+\newcommand{\kbvHandN}{214}
+\newcommand{\kbvHandD}{245}
+\newcommand{\maxDiffModel}{Granite-4.1-8B}
+\newcommand{\maxDiffK}{14}
+\newcommand{\maxDiffP}{one}
+\newcommand{\normHandZero}{two}
+\newcommand{\cueUp}{three}
+\newcommand{\cueDown}{two}
+\newcommand{\giftSwitch}{five}
+\newcommand{\normFull}{44}
+\newcommand{\normCells}{49}
+\newcommand{\exModel}{Qwen3-8B}
+\newcommand{\nGapSig}{seven}

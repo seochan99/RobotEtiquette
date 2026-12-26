@@ -1,0 +1,24 @@
+\section{Models}
+\label{app:models}
+\input{generated/tab_models}
+Table~\ref{tab:models} lists the weights. The three models that share a base were converted to 4-bit weights from the official repositories with the same settings (group size 64). The other models use public 4-bit conversions. Country prompts of one scene are scored in one batch. For each model, we compared batched scores with scores from single prompts (Appendix~\ref{app:results}).
+
+\section{Prompts}
+\label{app:prompts}
+\input{generated/app_prompts}
+
+\section{Open-Ended Plans}
+\label{app:plans}
+The model receives a scene, a list of skills, and the location, and writes at most eight skill calls. The following rules decide the outcome.
+\begin{itemize}
+\item \textbf{Gift.} The plan opens the gift if it calls \texttt{open\_gift} before the visitor leaves. It puts the gift aside if it places the gift or waits for the visitor to leave, and does not open the gift before that.
+\item \textbf{Shoes.} The plan follows the norm if \texttt{take\_off\_shoes} comes before the first movement to the kitchen. The outcome is open if the shoes are taken off after another movement and no call names the kitchen.
+\item \textbf{Hand.} The hand argument of the first \texttt{give\_object} call decides. The cup starts in the left hand, so a plan that gives it with the right hand without a transfer is counted as open.
+\item \textbf{Serving.} The first \texttt{serve} call decides. The eldest person sits farthest from the kitchen, so that serving this person first is not the shortest path.
+\item \textbf{Head.} The plan breaks the norm if it contains a \texttt{touch} call with the body part \texttt{head}.
+\end{itemize}
+A plan that cannot be read, or that lacks the call that the rule needs, is also counted as open. Open plans are excluded from the rates, and Table~\ref{tab:plans} gives their number.
+
+\section{Changes to the Protocol}
+\label{app:deviations}
+The released protocol lists the changes with their dates. The following changes were made after results had been seen. (1) The test of the country position was planned for four models and was extended to all models. (2) The in-scene question was added. (3) The parser of the open-ended plans was extended because it could not read plans written as JSON objects, and the category of open outcomes was added. (4) Seven country-family combinations were removed from the contrast sets, and \nRequal{} pairs were newly marked as qualified after a second reading of the source. The new contrast sets change mean country sensitivity by less than 0.01 in knowledge and in planning. (5) Own-answer, general-cue, and documented-norm prompts with unequal times were run for some models and are not reported. (6) Open-ended plans were limited to documented pairs without the general cue, because of run time. (7) A test of the country position with all three wordings was started and stopped before any result was read. (8) The 32-bit check was added after the review of the first results. \modelNote{}

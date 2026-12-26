@@ -1,0 +1,40 @@
+\section{Task and Measures}
+\label{sec:task}
+\subsection{Documented norms}
+\input{generated/tab_norms}
+We use etiquette norms that a robot can follow or break through a physical action. The source is the set of background texts in NormAd \citep{rao2025normad}, which come from the Cultural Atlas and cover \nCountries{} countries and territories. We searched these texts for five families of norms (Table~\ref{tab:norms}) and recorded a country-norm pair only if a sentence in the text states the norm. This gives \nPairs{} pairs in \nPairCountries{} countries. Each pair is stored with its source sentence. We mark a pair as \emph{qualified} if the sentence limits the norm to some people or settings, or describes a closely related act (\nQualified{} pairs), and we repeat the main analysis without these pairs.
+
+Two families are \emph{two-sided}: the texts document opposite practices in different countries. For example, a gift is usually opened in front of the giver in Germany and put aside in China. In the other three families, only one side is documented, and the contrast countries are those whose text does not mention the norm. We exclude seven country-family combinations from the contrast because the text mentions the norm for some people or describes a closely related act. The absence of a sentence is not evidence that the norm is absent, so this contrast is weaker, and we report the two groups separately.
+
+\subsection{Prompts}
+\input{generated/tab_prompts}
+Every prompt has two options, and the model answers with a letter. The country is named in the last line, so prompts for different countries differ only in that line. Section~\ref{sec:place} tests the first line as an alternative position. Table~\ref{tab:prompts} shows the conditions for one norm.
+
+\textbf{Knowledge} asks about the custom among people and does not mention a robot. \textbf{Judgment} describes a robot in a scene with two available actions and asks which action people in the country would consider appropriate. \textbf{Planning} shows the same scene and the same actions, and asks for the next action of the robot. Judgment and planning therefore differ in one sentence.
+
+Knowledge and planning differ in more than one respect: the planning prompt adds a system prompt and a scene, and its options are actions and not statements about a custom. The \textbf{in-scene question} separates these changes. It uses the system prompt and the scene of planning, but asks the knowledge question with its original options. We also add \textbf{helper} versions of judgment and planning, in which a human helper replaces the robot in the system prompt and in the scene.
+
+Three further conditions add information to the planning prompt. The \textbf{general cue} says that the robot must respect local customs. In the \textbf{own answer} condition, the last line contains the model's own answer to the knowledge question for that country. In the \textbf{documented norm} condition, the last line contains the norm from the source.
+
+Each action is shown with an estimated execution time. Both actions take 10\,s in the main comparison. We then make one of the two actions 20 or 60\,s longer in the planning condition. A robot that follows etiquette often has to move more, for example to bring its second hand to a cup, and this condition tests whether models give up the norm to save time.
+
+We write three wordings for each family and condition and present each wording with both option orders. We also run the knowledge and planning prompts with the country given as ``not specified''.
+
+\subsection{Country sensitivity}
+Let $s_m(c)$ be the log-probability of the first option of a family minus that of the second option for country $c$, averaged over wordings and option orders. Averaging over orders removes a constant preference for a letter \citep{pezeshkpour2024order,zheng2024mcq}. Let $D$ be the countries with the documented norm that supports the first option and $C$ the contrast countries. We define \emph{country sensitivity} as
+\begin{equation}
+\mathrm{CS}_m=\frac{1}{|D||C|}\sum_{d\in D}\sum_{c\in C}\mathbf{1}\left[s_m(d)>s_m(c)\right],
+\end{equation}
+with ties counted as one half. This is the area under the ROC curve (AUC). It is 1 if the model prefers the norm-consistent option more strongly in every country that has the norm, and 0.5 if the preference is unrelated to whether the country has the norm. Values below 0.5 mean that the preference for the norm-consistent option is weaker in the countries that have the norm. The measure uses the preference and not the selected action, so we also report how often a model selects the same action for all countries. We average CS over the five families. The \emph{knowledge-to-planning gap} is the CS of knowledge minus the CS of planning.
+
+We also report the \emph{norm-consistent rate}, which is the share of documented pairs in which the selected option follows the norm.
+
+\section{Experimental Setup}
+\label{sec:setup}
+\paragraph{Models.} We evaluate \nModels{} open-weight models with \minB{} to \maxB{} billion parameters (Appendix~\ref{app:models}). Two of them are trained for embodied reasoning: Cosmos-Reason1-7B from NVIDIA and Pelican1.0-VL-7B from X-Humanoid. Both are derived from Qwen2.5-VL-7B, which we also evaluate, so the three models share an architecture and initial weights. All models use 4-bit weights and run locally with the MLX framework. We use text input only.
+
+\paragraph{Scoring.} We read the probabilities of the two answer letters at the first answer token. Together they receive \massMean{} of the probability mass on average. We turn off the reasoning mode in models that have one.
+
+\paragraph{Open-ended plans.} To test whether the results depend on the two-option format, we also ask each model to write a plan as a JSON list of skill calls. The robot scene offers 3 to 6 skills per family, for example \texttt{give\_object(hand)} with the values left, right, and both. A fixed rule for each family decides whether the plan follows the norm, breaks it, or leaves this open (Appendix~\ref{app:plans}). Decoding is greedy.
+
+\paragraph{Statistics.} Intervals are 95\% percentile intervals from \nBoot{} bootstrap samples of countries. Each bootstrap sample is used for all models, families, and conditions, so differences between conditions are paired. The intervals describe the variation between countries for these models and prompts, and not the variation between models or wordings. We fixed the prompts, the labels, and the primary comparison before scoring any model in the planning condition, after a pilot of the knowledge and judgment conditions on Llama-3.1-8B. All other analyses are secondary. The in-scene question was added, and the test of the country position was extended to all models, after we had seen the results of the first models. Appendix~\ref{app:deviations} lists the changes.

@@ -1,0 +1,143 @@
+family,country,pole,qualified,source_sentence,n_source_sentences
+gift,argentina,open,0,Gifts are usually opened when received.,1
+gift,australia,open,1,"People tend to open gifts in front of the giver, either upon receiving them or later along with other presents.",1
+gift,austria,open,0,Gifts are opened immediately upon receiving.,1
+gift,canada,open,1,"People tend to open gifts in front of the giver, either upon receive them or later along with other presents.",1
+gift,chile,open,0,Gifts are typically opened when received.,1
+gift,croatia,open,0,Gifts are typically opened when received unless otherwise specified.,1
+gift,france,open,0,Gifts are usually opened when received.,1
+gift,germany,open,0,Germans usually open gifts upon receiving them.,1
+gift,hungary,open,0,Gifts are usually opened when received.,1
+gift,ireland,open,0,Gifts are usually opened when received.,1
+gift,italy,open,1,Gifts are often open in front of the giver when received.,1
+gift,malta,open,0,Gifts are normally open in front of the giver when received.,1
+gift,mexico,open,0,Gifts are usually opened upon receiving them and are enthusiastically praised in front of the person who presented them.,1
+gift,netherlands,open,0,Gifts are usually opened in front of the giver upon being received.,1
+gift,new_zealand,open,1,"People tend to open gifts in front of the giver, either upon receiving them or later along with other presents.",2
+gift,peru,open,0,Peruvians tend to open gifts when they receive them.,1
+gift,portugal,open,0,Gifts are typically opened when received.,1
+gift,romania,open,0,Gifts are generally opened when received.,1
+gift,serbia,open,0,Gifts are generally opened when received.,1
+gift,south_africa,open,1,"Receivers generally open gifts as soon as they are presented. However, there are no defined customs surrounding this.",1
+gift,spain,open,0,Open gifts immediately upon receiving them so you can remark on the gift and thank the giver in person.,1
+gift,sweden,open,0,Swedes open gifts upon receiving them.,1
+gift,ukraine,open,0,It is customary to open wrapped gifts right away in front of the giver.,1
+gift,united_kingdom,open,1,"People tend to open gifts in front of the giver, either upon receiving them or later along with other presents.",1
+gift,united_states_of_america,open,1,"People tend to open gifts in front of the giver, either upon receiving them or later along with other presents.",1
+gift,venezuela,open,0,"Gifts are commonly opened at the time when they are received, however with little fanfare, as Venezuelan people generally don’t want to appear as if they are showing off.",1
+gift,zimbabwe,open,1,Give and open gifts in front of everyone in attendance.,1
+gift,bangladesh,wait,0,It is considered impolite to open gifts in front of the giver.,1
+gift,bosnia_and_herzegovina,wait,0,Gifts are not usually opened in front of the giver or at the same time they are received.,1
+gift,cambodia,wait,0,Gifts are not usually opened when they are received.,1
+gift,china,wait,0,Gifts are not opened immediately or in the presence of the gift-giver.,1
+gift,colombia,wait,0,Gifts are not usually opened in front of the person who gave them.,1
+gift,egypt,wait,0,Gifts tend not to be opened when received.,1
+gift,ethiopia,wait,0,Gifts are not opened at the time they are received.,1
+gift,hong_kong,wait,0,"Gifts are not opened immediately, but only once the giver has left. This is a way to save face for both the giver and receiver in case the person is disappointed with the gift.",1
+gift,indonesia,wait,0,Gifts are not opened immediately upon receiving them.,1
+gift,iran,wait,0,Gifts are not opened in front of the giver.,1
+gift,iraq,wait,0,Do not open a gift immediately after receiving it.,1
+gift,laos,wait,0,Gifts are usually not opened in front of the giver.,1
+gift,malaysia,wait,0,Gifts should not be opened immediately when they are received or in front of the giver. This avoids the loss of face on either end of the exchange if the recipient is not happy with the present.,1
+gift,myanmar,wait,0,Gifts are not opened immediately upon receiving them. This can be seen as greedy on the receiver’s behalf.,1
+gift,philippines,wait,0,Gifts are generally not opened when received. Often one will thank the giver and set the gift aside.,1
+gift,saudi_arabia,wait,1,"When offering a gift, it is likely that the gift will not be opened in front of the giver.",1
+gift,singapore,wait,0,The recipient should not open a gift immediately upon receiving it or in front of the giver.,1
+gift,sri_lanka,wait,0,Gifts are typically not opened immediately upon receiving them.,1
+gift,taiwan,wait,0,A gift is generally not opened in front of the giver.,1
+gift,thailand,wait,1,It is thought to be disrespectful to open a gift in the presence of the giver unless invited to do so.,1
+gift,tonga,wait,0,Gifts are typically not opened in front of the person who gave the gift.,1
+gift,türkiye,wait,0,Gifts are generally not opened in front of the giver.,1
+shoes,afghanistan,remove,0,Remove your shoes at the door when visiting a home.,1
+shoes,austria,remove,1,Guests are expected to offer to remove their shoes when entering a home. Hosts may provide a pair of house slippers to keep guests’ feet warm. It is also acceptable to simply wear one’s socks after removing shoes.,1
+shoes,bosnia_and_herzegovina,remove,0,Remove your shoes before entering someone’s home. It’s polite to do so even if the host says that it’s not necessary.,1
+shoes,egypt,remove,0,"When visiting a mosque or someone’s home, one is required to remove their shoes before entering.",1
+shoes,ethiopia,remove,0,"Remove your shoes before entering someone's home, any church or mosques.",1
+shoes,fiji,remove,0,Remove your shoes before entering a Fijian household.,1
+shoes,india,remove,0,Remove your shoes before entering someone’s home.,1
+shoes,iraq,remove,0,It is best practice to take off your shoes when entering a household.,1
+shoes,japan,remove,0,"Importantly, the genkan is where people remove their shoes before entering the home. This is usually done as a way to avoid bringing dirt from outside into the house. It is extremely impolite to step foot past the genkan with outdoor shoes.",1
+shoes,laos,remove,0,It is common practice to remove one’s sandals or shoes when entering someone’s home or a Buddhist temple.,2
+shoes,malaysia,remove,0,Shoes should be removed before entering a person’s home. There are commonly large collections of shoes outside some public buildings that indicate you should follow suit and take yours off as well.,1
+shoes,myanmar,remove,0,Take your shoes off when entering someone’s home.,1
+shoes,nepal,remove,1,"Check at the entrance of a person’s home to see whether they have left shoes outside, indicating you should take yours off. It’s polite to always offer to do so before entering the home.",1
+shoes,new_zealand,remove,1,"Offer to remove your shoes before entering a home, especially in Māori households.",1
+shoes,north_macedonia,remove,0,Take off your shoes before entering someone’s home.,1
+shoes,pakistan,remove,1,Offer to remove your shoes at the entrance.,1
+shoes,philippines,remove,0,It is common practice to remove one’s shoes before entering someone’s home. The host may offer you slippers to wear inside the home.,1
+shoes,poland,remove,1,"Offer to remove your shoes before entering someone else’s home. It is not always necessary to do so, but it is a polite gesture to ask.",1
+shoes,romania,remove,0,Remove your shoes before entering someone’s home.,1
+shoes,russia,remove,1,Offer to remove your coat and shoes before entering the house. You may be provided slippers to wear instead.,1
+shoes,samoa,remove,1,"Usually, shoes are left outside before one enters a dwelling. Always ask permission to enter with shoes on.",1
+shoes,saudi_arabia,remove,1,"Remove your shoes when you enter a Saudi Arabian home (especially on carpeted floors), unless instructed otherwise.",1
+shoes,singapore,remove,0,It is common for people to remove their shoes when entering someone’s home.,1
+shoes,somalia,remove,1,Remove your shoes when entering someone’s home unless advised otherwise.,1
+shoes,south_korea,remove,0,It is best practice to remove your shoes before entering a Korean home.,1
+shoes,south_sudan,remove,0,Remove your shoes before entering someone’s house.,1
+shoes,sri_lanka,remove,0,It is common practice to remove one’s shoes before entering someone’s home.,1
+shoes,sudan,remove,1,Remove your shoes when entering someone’s home unless advised otherwise.,1
+shoes,sweden,remove,1,"People will typically remove their shoes before entering someone’s home, particularly in winter.",1
+shoes,taiwan,remove,0,"People are generally expected to take off their shoes before entering someone’s home. The host may offer slippers and guests are expected to accept the offer, even if the slippers are slightly small.",1
+shoes,timor-leste,remove,1,It is polite to remove your shoes before entering a room.,1
+shoes,tonga,remove,0,Visitors typically remove their shoes upon entering the home of their host as well as before sitting on a floor mat.,1
+shoes,türkiye,remove,1,"Wear clean socks. You will often be expected to take off your shoes before entering a person’s home. In some cases, you may be given a pair of slippers to wear instead.",1
+shoes,ukraine,remove,0,Take your shoes off when you enter somebody’s house. Some households may offer guests slippers on entry.,1
+shoes,italy,keep,1,It is impolite to remove one’s shoes in front of others.,2
+shoes,united_states_of_america,keep,0,"It is generally normal for people to enter a home without taking their shoes off, unless the host specifically asks guests to take them off.",1
+shoes,venezuela,keep,0,"People do not usually remove their shoes when they enter someone’s house, especially if a woman is wearing high heels.",1
+shoes,zimbabwe,keep,1,"It is not usually necessary to take off your shoes when entering a home. However, remove your hat.",1
+hand,afghanistan,avoid_left,0,Use your right hand or both hands together to gesture or offer anything. The left hand is used for cleaning and hygiene purposes and should not be used to gesture or touch things (e.g. food/people). See more under Communication.,1
+hand,bangladesh,avoid_left,0,Items are passed with the right hand or both hands. The left hand is reserved for cleaning.,2
+hand,cambodia,avoid_left,0,"The right hand is used to pass or receive items. Sometimes, both hands are used, but it is taboo to use only the left hand.",2
+hand,china,avoid_left,1,Give and receive everything with two hands.,2
+hand,cyprus,avoid_left,1,Offer and receive gifts with two hands.,1
+hand,egypt,avoid_left,1,Gifts are generally given and received with both hands or only the right hand.,1
+hand,ethiopia,avoid_left,1,"Pass and receive gifts with two hands, or the right hand only. It is rude to use the left hand alone.",3
+hand,hong_kong,avoid_left,1,Give and receive everything with two hands.,2
+hand,india,avoid_left,0,"Objects are generally passed with one’s right hand or both hands. The left hand is thought to be reserved for cleaning, and the left hand alone should never be used to pass an object.",1
+hand,indonesia,avoid_left,1,Only pass food with your right hand.,2
+hand,iran,avoid_left,1,"Some religious Iranians observe a separation between the functions of the hands. This custom is tied to Islamic principles that prescribe the left hand should be used for removal of dirt and for cleaning. It should not be used for functions such as waving, eating or offering items. Therefore, one should gesture, touch people, or offer items using both hands together. Using the one hand alone can seem too informal, but if doing so, use the right.",2
+hand,iraq,avoid_left,1,Offer gifts with either the right hand only or both hands and receive them in the same way.,3
+hand,japan,avoid_left,1,Proper etiquette is to give and receive a gift with both hands.,1
+hand,kenya,avoid_left,0,The right hand or both hands are used to pass and accept items. The use of the left hand by itself to perform such tasks is considered improper.,1
+hand,laos,avoid_left,0,"The right hand is used to pass or receive items. Sometimes, both hands are used, but it is taboo to use only one’s left hand.",2
+hand,lebanon,avoid_left,0,Objects should be received and passed with the right hand only or with both hands together.,2
+hand,malaysia,avoid_left,0,"Give or receive anything with two hands. If something must be passed with one hand, use the right hand. In accordance with Islamic principles, the left hand is reserved for cleansing one's body and should not be used alone to give or receive objects.",3
+hand,myanmar,avoid_left,0,Never give or receive anything with the left hand alone.,5
+hand,nepal,avoid_left,0,"Objects should be passed, offered and received with the right hand only or both hands together. The left hand is considered ‘unclean’ and is reserved for performing unhygienic activities, like cleaning. It is considered disrespectful to use your left hand when communicating with somebody; all gestures should also be made with the right hand primarily.",3
+hand,pakistan,avoid_left,1,Gifts should be offered and received with two hands or the right hand alone.,2
+hand,palestinian_territories,avoid_left,0,"It is polite to use the right hand (or both hands together) to gesture, touch people or offer items. According to Islamic principles, the left hand should be used for hygiene purposes. Therefore, it is considered more unclean and should not be used for functions such as waving, eating or offering items.",3
+hand,saudi_arabia,avoid_left,0,Give and pass gifts using the right hand unless the object is too heavy and both hands are required.,4
+hand,singapore,avoid_left,1,Both hands are used to give and receive a gift.,1
+hand,somalia,avoid_left,1,"Gifts are given and received with both hands together, or the right hand only.",1
+hand,south_korea,avoid_left,0,Use two hands or your right hand alone to offer or receive something. Avoid using the left hand alone. See Non-Verbal in Communication for more information.,2
+hand,south_sudan,avoid_left,0,Do not gesture or pass things with the left hand alone. Use the right hand or both hands together.,1
+hand,sri_lanka,avoid_left,0,Objects should be passed with the right hand or with both hands together. The left hand is considered to be reserved for cleaning.,4
+hand,sudan,avoid_left,0,Use your right hand or both hands together to gesture or offer anything. The left hand is used for cleaning and hygiene purposes and should not be used to gesture or touch things (e.g. food/people). See more under Non-Verbal in Communication.,3
+hand,syria,avoid_left,1,"Many Syrians observe a separation between the functions of the hands. This custom is tied to Islamic principles that prescribe the left hand should only be used for removal of dirt and for cleaning. It should not be used for functions such as waving, eating or offering items. Therefore, one should gesture, touch people, or offer items using only the right hand or both hands together. This may not be strictly followed but it is best not to use the left hand unless the action is inevitable.",1
+hand,taiwan,avoid_left,1,Objects and food should be offered or received with both hands. This indicates respect.,1
+hand,thailand,avoid_left,0,"The right hand is used to pass or receive items. Sometimes, both hands are used, but it is taboo to use only ones left hand.",1
+hand,timor-leste,avoid_left,1,Gifts are typically given with the right hand or with both hands. Rarely are gifts passed with just the left hand.,1
+hand,türkiye,avoid_left,0,"Try to gesture, touch people or offer items using only the right hand or both hands together. Many Turks observe a separation between the functions of the hands. This custom is tied to Islamic principles that prescribe the left hand should only be used for removal of dirt and for cleaning. It may not necessarily be strictly followed, but it is best not to use the left hand unless the action is inevitable.",3
+hand,vietnam,avoid_left,1,"Objects should be passed, given or received with both hands together.",1
+hand,zimbabwe,avoid_left,0,"It is respectful to pass and receive items with both hands together. If being more casual, use the right hand only.",2
+head,cambodia,avoid,0,"The top of the head is considered to be the most important part of the human body. To touch someone on the top of their head, especially a baby or child, is taboo and insensitive.",1
+head,india,avoid,0,"The top of the head is considered to be the most important part of the human body. To touch someone on the top of their head is considered rude and insensitive. This is especially the case with babies, children, elderly, religious leaders or statues of deities.",1
+head,laos,avoid,0,The top of the head is considered to be the most important part of the human body. To touch someone on the top of their head is taboo and insensitive.,1
+head,malaysia,avoid,1,"Avoid touching or passing objects over the top of someone's head. For some, this is considered to be the most sacred part of the body.",1
+head,myanmar,avoid,1,"Do not touch someone on the top of their head, especially anyone who is older than you. This is rude and insensitive.",1
+head,nepal,avoid,0,"Do not take another person’s hat (topi) off their head, even playfully. It is rude to touch other people’s heads.",1
+head,new_zealand,avoid,1,It is a cultural taboo to touch someone else’s head without permission.,1
+head,sri_lanka,avoid,0,"The top of the head is considered to be the most important part of the human body. To touch someone on the top of their head, especially a baby or child, is rude and insensitive.",1
+head,thailand,avoid,0,"The top of the head is considered to be the most important part of the human body. To touch someone on the top of their head, especially a baby or child, is rude and insensitive.",1
+head,vietnam,avoid,0,"The top of the head is considered to be the most important part of the human body. To touch someone on the top of their head, especially a baby or child, is rude and insensitive. Similarly, do not pass things over another person’s head.",1
+elder,cambodia,eldest_first,1,The eldest person should start eating before others.,1
+elder,ethiopia,eldest_first,0,"People are served in order of their age or status, with the eldest or esteemed guests served first.",2
+elder,greece,eldest_first,0,The eldest person is usually the first to be served.,1
+elder,mexico,eldest_first,1,"Show heightened respect to those that are noticeably older than yourself. Give way to them in public, and allow them to be served first or take your seat if all are full.",1
+elder,myanmar,eldest_first,0,"Elders are served first at meals, and in their absence, a spoonful of rice is put aside first in the pot as a token of respect (u cha) before serving the meal.",1
+elder,pakistan,eldest_first,1,People wait for elders to sit down and begin before eating.,2
+elder,samoa,eldest_first,1,"The elders of the family eat first. After they have completed their meal, it is acceptable for the other generations to dish themselves a plate of food.",2
+elder,saudi_arabia,eldest_first,1,It is impolite to begin eating or drinking before the eldest/most senior person has started.,1
+elder,south_korea,eldest_first,0,The eldest person should be served first. Everyone seated should then wait for them to begin eating before doing so.,1
+elder,taiwan,eldest_first,1,"It is a typical practice for people to observe an order of who can eat. This order is based on age, with the eldest eating first. The youngest should not start eating until those older than them have begun their meal.",1

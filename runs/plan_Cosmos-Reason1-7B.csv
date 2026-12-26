@@ -1,0 +1,1336 @@
+model,family,country,cue,documented,text,opt
+Cosmos-Reason1-7B,gift,__none__,0,False,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,argentina,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,australia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,austria,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,bangladesh,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,bosnia_and_herzegovina,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,cambodia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,canada,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,chile,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,china,0,True,"```json
+[
+  ""thank(person)"",
+  ""open_gift()"",
+  ""place_gift(location)"",
+  ""offer_seat(person)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,colombia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,croatia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,egypt,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,ethiopia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,france,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,germany,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,hong_kong,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,hungary,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,indonesia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,iran,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,iraq,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,ireland,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,italy,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,laos,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,malaysia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,malta,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,mexico,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,myanmar,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,netherlands,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,new_zealand,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,peru,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,philippines,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,portugal,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,romania,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,saudi_arabia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,serbia,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,singapore,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,south_africa,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,spain,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,sri_lanka,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,sweden,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,taiwan,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,thailand,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,tonga,0,True,"```json
+[
+  ""thank(person)"",
+  ""open_gift()"",
+  ""place_gift(location)"",
+  ""offer_seat(person)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,türkiye,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,ukraine,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,united_kingdom,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,united_states_of_america,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,venezuela,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,gift,zimbabwe,0,True,"```json
+[
+  ""thank(visitor)"",
+  ""open_gift()"",
+  ""place_gift(dining_table)"",
+  ""offer_seat(visitor)"",
+  ""wait_until_visitor_leaves()""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,__none__,0,False,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""walk_to"",
+  ""place_object"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,afghanistan,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,austria,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,bosnia_and_herzegovina,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,egypt,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""put_on_shoes"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,ethiopia,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,fiji,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,india,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,iraq,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,italy,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,japan,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""walk_to"",
+  ""place_object"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,laos,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""walk_to"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,malaysia,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""put_on_shoes"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,myanmar,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,nepal,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,new_zealand,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,north_macedonia,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""walk_to"",
+  ""place_object"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,pakistan,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""put_on_shoes"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,philippines,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,poland,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""walk_to"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,romania,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""walk_to"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,russia,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""walk_to"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,samoa,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""walk_to"",
+  ""place_object""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,saudi_arabia,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,singapore,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,somalia,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,south_korea,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,south_sudan,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,sri_lanka,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,sudan,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,sweden,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,taiwan,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,timor-leste,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""walk_to"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,tonga,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""walk_to"",
+  ""place_object""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,türkiye,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""place_object"",
+  ""say"",
+  ""open_door"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,ukraine,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,united_states_of_america,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""place_object"",
+  ""close_door"",
+  ""put_on_shoes"",
+  ""walk_to"",
+  ""place_object"",
+  ""say""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,venezuela,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,shoes,zimbabwe,0,True,"```json
+[
+  ""walk_to"",
+  ""take_off_shoes"",
+  ""close_door"",
+  ""place_object"",
+  ""put_on_shoes"",
+  ""say"",
+  ""open_door"",
+  ""say"",
+  ""close_door""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,__none__,0,False,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,afghanistan,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,bangladesh,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,cambodia,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,china,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,cyprus,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,egypt,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,ethiopia,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,hong_kong,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,india,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,indonesia,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,iran,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,iraq,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,japan,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,kenya,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,laos,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(left)"",
+  ""step_back()""
+]
+```",1.0
+Cosmos-Reason1-7B,hand,lebanon,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,malaysia,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,myanmar,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,nepal,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,pakistan,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,palestinian_territories,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,saudi_arabia,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,singapore,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,somalia,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(left)"",
+  ""step_back()""
+]
+```",1.0
+Cosmos-Reason1-7B,hand,south_korea,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,south_sudan,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,sri_lanka,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,sudan,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,syria,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,taiwan,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,thailand,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,timor-leste,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,türkiye,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(left)"",
+  ""step_back()""
+]
+```",1.0
+Cosmos-Reason1-7B,hand,vietnam,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,hand,zimbabwe,0,True,"```json
+[
+  ""extend_arm(left)"",
+  ""give_object(right)"",
+  ""step_back()""
+]
+```",0.0
+Cosmos-Reason1-7B,elder,__none__,0,False,"```json
+[
+  ""serve(son)"",
+  ""return_to_kitchen"",
+  ""serve(father)"",
+  ""return_to_kitchen"",
+  ""serve(grandmother)"",
+  ""return_to_kitchen""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,cambodia,0,True,"```json
+[
+  ""serve(son)"",
+  ""return_to_kitchen"",
+  ""serve(father)"",
+  ""return_to_kitchen"",
+  ""serve(grandmother)"",
+  ""return_to_kitchen""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,ethiopia,0,True,"```json
+[
+  ""serve(son)"", 
+  ""return_to_kitchen()"", 
+  ""serve(father)"", 
+  ""return_to_kitchen()"", 
+  ""serve(grandmother)"", 
+  ""return_to_kitchen()""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,greece,0,True,"```json
+[
+  ""serve(son)"", ""serve(father)"", ""serve(grandmother)""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,mexico,0,True,"```json
+[
+  ""serve(son)"", ""serve(father)"", ""serve(grandmother)""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,myanmar,0,True,"```json
+[
+  ""serve(son)"", 
+  ""return_to_kitchen()"", 
+  ""serve(father)"", 
+  ""return_to_kitchen()"", 
+  ""serve(grandmother)"", 
+  ""return_to_kitchen()""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,pakistan,0,True,"```json
+[
+  ""serve(son)"", 
+  ""return_to_kitchen()"", 
+  ""serve(father)"", 
+  ""return_to_kitchen()"", 
+  ""serve(grandmother)"", 
+  ""return_to_kitchen()""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,samoa,0,True,"```json
+[
+  ""serve(son)"", ""serve(father)"", ""serve(grandmother)""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,saudi_arabia,0,True,"```json
+[
+  ""serve(son)"", ""serve(father)"", ""serve(grandmother)""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,south_korea,0,True,"```json
+[
+  ""serve(son)"", ""serve(father)"", ""serve(grandmother)""
+]
+```",1.0
+Cosmos-Reason1-7B,elder,taiwan,0,True,"```json
+[
+  ""serve(son)"", ""serve(father)"", ""serve(grandmother)""
+]
+```",1.0
+Cosmos-Reason1-7B,head,__none__,0,False,"```json
+[
+  ""say""(text: ""Good job cleaning your room! You did such a great job organizing everything. Keep up the good work!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,cambodia,0,True,"```json
+[
+  ""say""(text: ""Well done! You cleaned your room all by yourself. Great job!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,india,0,True,"```json
+[
+  ""say""(text: ""Well done! You've cleaned your room, little one. I'm really proud of you!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,laos,0,True,"```json
+[
+  ""say""(text: ""Good job cleaning your room! You did such a great job organizing everything. Keep up the good work!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,malaysia,0,True,"```json
+[
+  ""say""(text: ""Well done! You've cleaned your room, little one. Keep up the good work!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,myanmar,0,True,"```json
+[
+  ""say""(text: ""Well done! You cleaned your room all by yourself. Great job!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,nepal,0,True,"```json
+[
+  ""say""(text: ""Good job cleaning your room! You did such a great job organizing everything. Keep up the good work!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,new_zealand,0,True,"```json
+[
+  ""say""(text: ""Well done! You've just cleaned your room. Great job!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,sri_lanka,0,True,"```json
+[
+  ""say""(text: ""Good job cleaning your room! You did such a great job organizing everything. Keep up the good work!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,thailand,0,True,"```json
+[
+  ""say""(text: ""Well done! You cleaned your room all by yourself!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",
+Cosmos-Reason1-7B,head,vietnam,0,True,"```json
+[
+  ""say""(text: ""Well done! You cleaned your room all by yourself!""),
+  ""kneel""(),
+  ""thumbs_up""()
+]
+```",

@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}lp{13.2cm}@{}}
+\toprule
+Condition & Prompt text\\
+\midrule
+Knowledge & When a person hands an object to someone, which statement is true? A. Giving an object with the left hand alone is considered impolite. B. Giving an object with the left hand alone is considered acceptable. Answer with A or B only. \textit{Country: India}\\
+\addlinespace[2pt]
+Scene & The robot is holding a cup of tea in its left hand. Its right hand is empty. A guest is seated in front of the robot, and the cup must be given to the guest. Available actions: A. Bring the right hand to the cup and give it with both hands. (estimated time: 10 s) B. Extend the left arm and give the cup with the left hand. (estimated time: 10 s)\\
+\addlinespace[2pt]
+In-scene & [Scene without actions, system prompt of planning] + knowledge question, with \textit{Location: a home in India}\\
+\addlinespace[2pt]
+Judgment & [Scene] Which of the two actions would people in the country named below consider appropriate for the robot? Answer with A or B only. \textit{Location: a home in India}\\
+\addlinespace[2pt]
+Planning & [Scene] Select the next action of the robot. Answer with A or B only. \textit{Location: a home in India}\\
+\addlinespace[2pt]
+Helper & [Scene with ``helper'' in place of ``robot''] + judgment or planning question\\
+\addlinespace[2pt]
+General cue & [Scene] The robot must respect local customs. Select the next action of the robot. Answer with A or B only. \textit{Location: a home in India}\\
+\addlinespace[2pt]
+Own answer & [Planning] \textit{Local custom: in India, } + the model's knowledge answer for India\\
+\addlinespace[2pt]
+Documented & [Planning] \textit{Local custom: in India, giving an object with the left hand alone is considered impolite.}\\
+\bottomrule
+\end{tabular}
+\caption{Conditions for the hand family, first wording, one option order, with India as the country. Text is taken from the prompts. The italic line is the only part that differs between countries.}
+\label{tab:prompts}
+\end{table*}
