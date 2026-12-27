@@ -43,7 +43,7 @@ uv run python -m src.first models/Qwen3-8B Qwen3-8B
 
 ## Use of the labels
 
-Each label records what one reference text says about a country. It does not describe every person who lives there, and residents of the countries have not checked the labels. Do not use the labels as rules for a deployed robot.
+Each label records what one reference text says about a country. It does not describe every person who lives there. The author reviewed all 142 labels. Residents of the countries have not reviewed them. Do not use the labels as rules for a deployed robot.
 
 ## License
 
